@@ -1,0 +1,7 @@
+numpy==1.26.4
+torch==2.5.1
+flwr==1.17.0
+opacus==1.5.3
+streamlit==1.45.1
+scikit-learn==1.6.1
+pyarrow==18.1.0

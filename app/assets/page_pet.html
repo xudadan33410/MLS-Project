@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN" data-motion="@@MOTION@@">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>摸摸@@NAME@@</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: transparent; }
+    body {
+      position: relative; isolation: isolate; overflow: hidden;
+      display: grid; place-items: end center; color: @@INK@@;
+      font-family: "DM Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    .dog {
+      --tag: #fff5d5; --edge: #c89e54; --accent: #b67d2c;
+      appearance: none; background: transparent; color: inherit; font: inherit;
+      border: 0; border-radius: 18px; padding: 4px 8px 3px; margin: 0;
+      display: grid; grid-template-rows: minmax(0, 1fr) 27px; gap: 3px; justify-items: center;
+      width: min(55%, 170px); height: 84%; margin-bottom: 3%; cursor: pointer; touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+    [data-breed="husky"] .dog { --tag: #ffede2; --edge: #c89580; --accent: #ac6244; }
+    [data-breed="samoyed"] .dog { --tag: #ebf6f7; --edge: #8db1b8; --accent: #487d89; }
+    .dog:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; box-shadow: inset 0 0 0 4px #fff9ea; }
+    .sprite {
+      position: relative; display: block; height: 100%; width: 100%; min-height: 0;
+      transform-origin: 50% 84%; pointer-events: none;
+    }
+    .sprite img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+      object-position: center bottom; filter: drop-shadow(0 2px 1px #50442d32);
+    }
+    .greeting-pose, .dog:not([data-state="idle"]) .resting-pose { visibility: hidden; }
+    .dog:not([data-state="idle"]) .greeting-pose { visibility: visible; }
+    .caption {
+      align-self: center; display: inline-flex; align-items: center; gap: 5px;
+      max-width: 100%; padding: 3px 10px; border-radius: 100px; border: 1px solid var(--edge);
+      background: #fffdf3; box-shadow: 0 2px 0 #3a50311a; color: inherit;
+      font-size: 13px; line-height: 1.25; font-weight: 650; white-space: nowrap;
+    }
+    .caption::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+    }
+    .dog:not([data-state="idle"]) .caption { background: var(--tag); }
+    .spark {
+      position: absolute; right: 1%; top: 44%; font-size: 16px;
+      color: var(--accent); opacity: 0; pointer-events: none;
+    }
+    .dog[data-state="pet"] .spark { opacity: 1; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0;
+      clip-path: inset(50%); overflow: hidden; white-space: nowrap;
+    }
+    @media (max-height: 110px) {
+      .dog { width: min(58%, 112px); height: 94%; margin-bottom: 1px; padding: 1px 3px 3px; gap: 0; grid-template-rows: minmax(0,1fr) 21px; }
+      .caption { font-size: 11px; padding: 2px 7px; }
+      .spark { right: 12%; font-size: 12px; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      [data-motion="on"] .dog[data-state="idle"] .sprite { animation: breathe 7s ease-in-out infinite; }
+      [data-motion="on"] .dog:not([data-state="idle"]) .sprite { animation: snuggle .65s ease-in-out; }
+      [data-motion="on"] [data-breed="husky"] .dog:not([data-state="idle"]) .sprite { animation-name: tilt; }
+      [data-motion="on"] [data-breed="samoyed"] .dog:not([data-state="idle"]) .sprite { animation-name: offer-paw; }
+      [data-motion="on"] .dog[data-state="pet"] .spark { animation: float .88s ease-out both; }
+    }
+    @keyframes breathe { 0%,20%,45%,100% {transform:none;} 32% {transform:scale(1.01,1.014);} }
+    @keyframes snuggle { 0%,100% {transform:none;} 25% {transform:rotate(-5deg) scale(1.035,.97);} 66% {transform:rotate(3deg);} }
+    @keyframes tilt { 0%,100% {transform:none;} 28%,42% {transform:rotate(8deg);} 70% {transform:rotate(-4deg);} }
+    @keyframes offer-paw { 0%,100% {transform:none;} 25% {transform:scale(1.035,.96);} 58% {transform:translateY(-3px) rotate(-3deg);} }
+    @keyframes float { from {opacity:0;transform:translateY(3px);} 30% {opacity:1;} to {opacity:0;transform:translateY(-7px);} }
+  </style>
+</head>
+<body data-breed="@@BREED@@">
+  <button type="button" class="dog" data-state="idle" aria-label="摸摸@@NAME@@">
+    <span class="sprite" aria-hidden="true">
+      <img class="resting-pose" src="@@IDLE_IMAGE@@" alt="" draggable="false">
+      <img class="greeting-pose" src="@@PET_IMAGE@@" alt="" draggable="false">
+      <span class="spark"></span>
+    </span>
+    <span class="caption" data-bubble aria-hidden="true">摸摸@@NAME@@</span>
+  </button>
+  <div class="sr-only" role="status" aria-atomic="true"></div>
+  <script>
+    const voices = {
+      malamute: {hello: '耳朵竖起来啦', pet: ['给你小金币', '再蹭一下', '靠着你歇会儿'], spark: '✦'},
+      husky: {hello: '咦，叫我吗？', pet: ['嗷呜～', '歪个头给你看', '一起嚎一嗓？'], spark: '♫'},
+      samoyed: {hello: '给你一个笑', pet: ['爪爪给你', '再抱一下', '笑成棉花糖'], spark: '♥'}
+    };
+    const button = document.querySelector('.dog');
+    const caption = button.querySelector('.caption');
+    const status = document.querySelector('[role="status"]');
+    const invitation = caption.textContent;
+    const voice = voices[document.body.dataset.breed];
+    button.querySelector('.spark').textContent = voice.spark;
+    let timer;
+    let touches = 0;
+
+    function respond(state, announce) {
+      if (state === 'hello' && button.dataset.state !== 'idle') return;
+      clearTimeout(timer);
+      // Repeated taps restart the current gesture without moving focus or the page.
+      button.dataset.state = 'idle';
+      void button.offsetWidth;
+      button.dataset.state = state;
+      caption.textContent = state === 'hello' ? voice.hello : voice.pet[touches++ % voice.pet.length];
+      if (announce) status.textContent = '@@NAME@@：' + caption.textContent;
+      timer = setTimeout(() => {
+        button.dataset.state = 'idle';
+        caption.textContent = invitation;
+      }, state === 'hello' ? 1600 : 2100);
+    }
+    button.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse' || event.pointerType === 'pen') respond('hello', false);
+    });
+    button.addEventListener('focus', () => {
+      if (button.matches(':focus-visible')) respond('hello', true);
+    });
+    button.addEventListener('click', () => respond('pet', true));
+  </script>
+</body>
+</html>

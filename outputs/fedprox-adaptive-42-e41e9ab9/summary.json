@@ -1,0 +1,59 @@
+{
+  "test": {
+    "accuracy": 0.09333333333333334,
+    "macro_f1": 0.018666666666666668
+  },
+  "unseen": {
+    "accuracy": 0.102,
+    "macro_f1": 0.021780834313636775
+  },
+  "config": {
+    "seed": 42,
+    "rounds": 2,
+    "per_round": 10,
+    "method": "fedprox",
+    "scheduler": "adaptive",
+    "iid": false,
+    "dropout": 0.1,
+    "dp": true,
+    "epsilon_limit": 18,
+    "minimum": 2
+  },
+  "quantization": {
+    "FP32": {
+      "accuracy": 0.09333333333333334,
+      "macro_f1": 0.018666666666666668,
+      "bytes": 53136,
+      "single_cpu_ms": 0.006749993190169334
+    },
+    "INT8": {
+      "accuracy": 0.09333333333333334,
+      "macro_f1": 0.018666666666666668,
+      "bytes": 16128,
+      "single_cpu_ms": 0.03574998117983341
+    }
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "privacy_delta": 1e-05,
+  "total_payload_bytes": 1846944,
+  "mean_sim_seconds": 0.9672345418595552,
+  "p95_sim_seconds": 1.2582463082432107,
+  "first_validation_f1_at_070": null,
+  "successful_rounds": 2,
+  "last": {
+    "round": 2,
+    "accuracy": 0.11333333333333333,
+    "macro_f1": 0.036499584602603156,
+    "selected": 10,
+    "completed": 10,
+    "aggregated": true,
+    "sim_seconds": 1.2905809489525057,
+    "payload_bytes": 1026080,
+    "host_wall_seconds": 0.7368989591486752,
+    "fairness": 0.6666666666666666,
+    "max_epsilon": 5.7017960253720235
+  }
+}

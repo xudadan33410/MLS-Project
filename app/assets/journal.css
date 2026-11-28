@@ -1,0 +1,267 @@
+/* Pocket journal: soft paper, alpine cut-outs and three illustrated reading tabs. */
+:root {
+    --ink:#243c35; --muted:#52665b; --edge:#cbd5c8; --card:#fffefa;
+    --lift:0 3px 0 #314c3c11,0 9px 24px #314c3c09;
+    --round:19px; --mark:#e5aa4b;
+}
+.stApp {
+    color:var(--ink); font-family:"DM Sans","PingFang SC",system-ui,sans-serif;
+    background-color:var(--sky);
+    background-image:radial-gradient(ellipse at 7% 5%,#fffcdfa6,transparent 40%),
+        radial-gradient(ellipse at 90% 20%,var(--wash),transparent 54%),
+        radial-gradient(#46634a20 .85px,transparent .95px);
+    background-size:auto,auto,9px 9px;
+    background-attachment:fixed;
+}
+[data-testid="stAppViewContainer"],[data-testid="stMain"] {background:transparent;}
+[data-testid="stHeader"] {background:transparent;height:0;}
+[data-testid="stToolbar"],[data-testid="stDecoration"] {display:none;}
+[data-testid="stMainBlockContainer"] {max-width:1160px;padding:clamp(14px,2.5vw,34px) clamp(12px,3.3vw,48px) 60px;}
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"] {gap:.85rem;}
+.st-key-masthead {
+    padding:9px 14px;background:var(--paper);border:1px solid var(--edge);border-radius:18px;
+    box-shadow:0 2px 0 #314c3c0c;
+}
+.st-key-masthead > [data-testid="stHorizontalBlock"] {
+    display:grid;grid-template-columns:minmax(0,1fr) 142px 72px 114px;align-items:center;gap:8px;
+}
+.st-key-masthead > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {width:100%;min-width:0;}
+.brand {display:flex;align-items:center;gap:9px;white-space:nowrap;}
+.brand-mark {
+    width:43px;height:43px;flex:none;display:grid;place-items:center;overflow:hidden;
+    border-radius:50%;border:1px solid #d8bd77;background:#f8dfa0;box-shadow:inset 0 0 0 2px #fff1cc;
+}
+.brand-mark img {display:block;width:100%;height:100%;object-fit:contain;object-position:50% 65%;transform:scale(1.08);}
+.brand strong {display:block;color:var(--deep);font-size:21px;line-height:1.2;letter-spacing:.02em;font-weight:780;}
+.brand small {display:block;margin-top:2px;color:var(--muted);font-size:11px;line-height:1.15;}
+.brand time {margin-left:8px;border-left:1px solid var(--edge);padding-left:14px;font:500 11px/1.2 ui-monospace,monospace;color:var(--muted);}
+/* The ledger is a selector. The other two controls are tools. */
+.st-key-masthead [data-baseweb="select"] > div {
+    height:44px;min-height:44px;align-items:center;border:1px solid color-mix(in srgb,var(--deep) 22%,var(--wash));
+    border-radius:13px;background:var(--wash);color:var(--deep);
+}
+.st-key-masthead [data-baseweb="select"] > div::before {
+    content:"";width:12px;height:15px;flex:none;margin-left:12px;box-sizing:border-box;
+    border:1.5px solid currentColor;border-radius:2px 3px 3px 2px;
+    background:linear-gradient(90deg,transparent 2px,currentColor 2px 3px,transparent 3px);
+}
+.st-key-masthead [data-baseweb="select"] > div > div:first-child {padding:0 0 0 6px;min-width:0;}
+.st-key-masthead [data-baseweb="select"] > div > div:last-child {padding:0 8px 0 3px;}
+.st-key-masthead [data-baseweb="select"] div[value] {height:auto;line-height:1.3;font-size:14px;font-weight:680;color:var(--deep);}
+.st-key-masthead [data-baseweb="select"] svg {width:17px;color:var(--deep);}
+.st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]) {
+    min-height:44px;gap:6px;padding:0 7px;white-space:nowrap;border:1px solid transparent;
+    border-radius:11px;background:transparent;color:var(--deep);
+}
+.st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]) p {
+    color:inherit;font-size:14px;line-height:1.2;font-weight:630;
+}
+.st-key-masthead [data-testid="stPopoverButton"] > div:has(svg) {display:none;}
+.st-key-masthead button > span:has(> [data-testid="stIconMaterial"]) {margin:0;flex:none;}
+.st-key-masthead [data-testid="stIconMaterial"] {font-size:20px;}
+.st-key-masthead [data-testid="stBaseButton-secondary"] {background:var(--card);border-color:var(--edge);}
+.st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]):hover {background:var(--wash);border-color:var(--edge);}
+.st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]):focus-visible {outline:2px solid var(--deep);outline-offset:2px;}
+@media (max-width:920px) {
+    .brand time {display:none;}
+    .st-key-masthead {padding:7px 10px;}
+    .st-key-masthead > [data-testid="stHorizontalBlock"] {grid-template-columns:minmax(0,1fr) 124px 66px 106px;gap:5px;}
+    .brand-mark {width:37px;height:37px;}
+    .brand strong {font-size:18px;}
+}
+@media (max-width:480px) {
+    .st-key-masthead {padding:5px 7px;border-radius:15px;}
+    .st-key-masthead > [data-testid="stHorizontalBlock"] {grid-template-columns:minmax(0,1fr) 96px 44px 82px;gap:3px;}
+    .brand {gap:5px;}
+    .brand-mark {width:31px;height:31px;}
+    .brand strong {font-size:15px;}
+    .brand small {display:none;}
+    .st-key-masthead [data-baseweb="select"] > div::before {display:none;}
+    .st-key-masthead [data-baseweb="select"] > div > div:first-child {padding-left:10px;}
+    .st-key-masthead [data-baseweb="select"] div[value] {font-size:13px;}
+    .st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]) {gap:3px;padding:0 3px;}
+    .st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]) p {font-size:12px;}
+    .st-key-masthead [data-testid="stIconMaterial"] {font-size:16px;}
+}
+@media (max-width:370px) {
+    .st-key-masthead {padding-inline:4px;}
+    .st-key-masthead > [data-testid="stHorizontalBlock"] {grid-template-columns:minmax(0,1fr) 87px 44px 63px;gap:2px;}
+    .brand {gap:3px;}
+    .brand-mark {width:24px;height:24px;}
+    .brand strong {font-size:14px;letter-spacing:0;}
+    .st-key-masthead [data-baseweb="select"] > div > div:first-child {padding-left:5px;}
+    .st-key-masthead [data-baseweb="select"] > div > div:last-child {padding:0 4px 0 2px;}
+    .st-key-masthead [data-baseweb="select"] svg {width:15px;}
+    .st-key-masthead :is([data-testid="stPopoverButton"],[data-testid="stBaseButton-secondary"]) {flex-direction:column;gap:2px;}
+}
+/* Primary navigation stays keyboard-operable through the native radio controls. */
+.st-key-journalnav [role="radiogroup"] {display:flex;flex-wrap:nowrap;align-items:stretch;gap:9px;margin:0;}
+.st-key-journalnav [role="radiogroup"] label {
+    --dog-icon:var(--malamute);--accent:#e5a83e;
+    flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:.65rem;
+    position:relative;cursor:pointer;min-height:59px;margin:0!important;padding:6px 14px;
+    border:1px solid #c8d4c9;border-radius:17px;background:#fffcf3;box-shadow:0 2px 0 #314c3c13;
+    transition:transform .16s ease,background .16s ease;
+}
+.st-key-journalnav [role="radiogroup"] label:nth-of-type(2) {--dog-icon:var(--husky);--accent:#e9a08a;}
+.st-key-journalnav [role="radiogroup"] label:nth-of-type(3) {--dog-icon:var(--samoyed);--accent:#9abfd7;}
+.st-key-journalnav [role="radiogroup"] label::before {content:"";width:40px;height:40px;flex:none;background:#ffffffab var(--dog-icon) center bottom/94% auto no-repeat;border-radius:50%;box-shadow:0 0 0 1px #304e3f20;transition:transform .2s;}
+.st-key-journalnav [role="radiogroup"] label>div:first-child {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.st-key-journalnav [role="radiogroup"] label>div:last-child {padding:0;margin:0;}
+.st-key-journalnav [role="radiogroup"] label p {margin:0;font-size:15px;font-weight:730;color:var(--ink);}
+.st-key-journalnav [role="radiogroup"] label:has(input:checked) {background:var(--deep);border-color:var(--deep);box-shadow:inset 0 -3px 0 var(--accent),var(--lift);}
+.st-key-journalnav [role="radiogroup"] label:has(input:checked) p {color:white!important;}
+.st-key-journalnav [role="radiogroup"] label:hover::before {transform:rotate(-7deg);}
+.st-key-journalnav [role="radiogroup"] label:has(input:focus-visible) {outline:3px solid #b57423;outline-offset:2px;}
+/* The entry card leads each page. The landscape occupies a separate column. */
+.st-key-journalentry {background:var(--card);border:1px solid var(--edge);border-radius:24px;box-shadow:var(--lift);padding:clamp(15px,2.3vw,28px);}
+.st-key-journalentry [data-testid="stForm"] {background:transparent;border:0;padding:0;}
+.st-key-journalentry label[data-testid="stWidgetLabel"] p {font-weight:660;}
+.card-title {display:flex;align-items:center;gap:10px;margin:0!important;padding:0!important;font-size:clamp(17px,2vw,22px)!important;line-height:1.4!important;letter-spacing:-.035em;color:var(--deep)!important;font-weight:760!important;}
+.card-glyph {display:inline-grid;place-items:center;flex:none;width:32px;height:32px;border-radius:11px;background:var(--wash);color:var(--deep);font:20px/1 "Material Symbols Rounded";font-feature-settings:"liga";overflow:hidden;}
+.st-key-journalentry .card-title {font-size:clamp(22px,2.6vw,32px)!important;gap:11px;}
+.st-key-journalentry .card-glyph {width:36px;height:36px;background:#ffedbd;}
+/* The pet uses the illustration column and scrolls with the entry card. */
+[data-testid="stMainBlockContainer"] .st-key-pagepet {
+    align-items:center;gap:0;padding:0 0 7px;
+    background-color:var(--paper);background-position:center 72%;background-size:cover;background-repeat:no-repeat;
+    border:1px solid #695a4529;border-radius:18px;box-shadow:0 2px 0 #6f61451a;
+}
+.st-key-pagepet iframe {
+    box-sizing:border-box;display:block;width:100%;height:auto;max-height:228px;aspect-ratio:1.62;
+    border:0;background:transparent;
+}
+.pet-tip {width:100%;padding-inline:8px;color:var(--deep);text-align:center;}
+.pet-tip summary {
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:32px;padding:4px 11px;
+    border:1px solid #695a4547;border-radius:20px;background:#fffcf3f5;box-shadow:0 1px 2px #62482722;
+    cursor:pointer;list-style:none;font-size:13px;font-weight:650;
+}
+.pet-tip summary::-webkit-details-marker {display:none;}
+.pet-tip summary::after {content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1px 1px 0;transform:translateY(-2px) rotate(45deg);}
+.pet-tip[open] summary::after {transform:translateY(2px) rotate(225deg);}
+.pet-tip summary:hover,.pet-tip summary:focus-visible {background:var(--wash);color:var(--deep);}
+.pet-tip summary:focus-visible {outline:2px solid var(--deep);outline-offset:2px;}
+.pet-tip p {margin:3px auto 0;max-width:30em;padding:7px 10px;border-radius:9px;background:var(--paper);color:var(--ink);text-align:left;font-size:13px;line-height:1.55;}
+/* Clean, individually framed ledger surfaces for numbers, results and controls. */
+.st-key-journalpaper {background:transparent;}
+.st-key-journalpaper > [data-testid="stVerticalBlockBorderWrapper"],
+.st-key-journalpaper [data-testid="stColumn"] > [data-testid="stVerticalBlockBorderWrapper"]:has(> [data-testid="stVerticalBlock"] > [data-testid="stElementContainer"] > [data-testid="stHtml"] > .card-title) {
+    background:var(--card);border-color:var(--edge);border-radius:var(--round);box-shadow:var(--lift);
+}
+.st-key-journalpaper [data-testid="stMetric"] {height:100%;padding:13px 17px;background:var(--card);border:1px solid var(--edge);border-radius:16px;box-shadow:inset 0 -3px 0 var(--wash);}
+[data-testid="stMetricLabel"] p {color:var(--muted);font-size:13px;font-weight:620;}
+[data-testid="stMetricValue"] {color:var(--deep);font-size:clamp(20px,2.45vw,31px);font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.045em;}
+[data-testid="stWidgetLabel"] p {color:var(--ink);}
+input,[data-testid="stMetricValue"],.trip-budget dd {font-variant-numeric:tabular-nums;}
+[data-baseweb="input"],[data-baseweb="base-input"],[data-testid="stNumberInputContainer"],[data-baseweb="select"]>div {border-radius:11px;}
+[data-baseweb="input"],[data-testid="stNumberInputContainer"],[data-baseweb="select"]>div {background:#f4f6ef;border-color:#cfd9cf;}
+[data-baseweb="input"]:focus-within,[data-testid="stNumberInputContainer"]:focus-within,[data-baseweb="select"]:focus-within>div {outline:2px solid var(--deep);outline-offset:1px;}
+[data-testid="stForm"] {background:var(--card);border-color:var(--edge);border-radius:13px;}
+[data-testid="stExpander"] details {background:var(--card);border-radius:13px;border-color:var(--edge);}
+[data-testid="stExpander"] summary {color:var(--ink);}
+[data-testid="stAlertContainer"] {border-radius:13px;}
+.st-key-receipt-review {
+    border:1px dashed #bba78b;border-radius:14px;
+    background:var(--paper) var(--husky) no-repeat 10px center / 40px 40px;
+    padding:9px 12px 9px 60px;gap:1px;overflow-wrap:anywhere;
+}
+.st-key-receipt-review p {margin:0;color:var(--deep);}
+[data-testid="stTabs"] [role="tablist"] {gap:4px;}
+[data-testid="stTabs"] [role="tab"] {padding:4px 12px;border-radius:9px 9px 0 0;color:var(--muted);}
+[data-testid="stTabs"] [role="tab"][aria-selected="true"] {color:var(--deep);background:var(--wash);font-weight:700;}
+.stButton button,.stFormSubmitButton button,.stDownloadButton button,[data-testid="stPopoverButton"],[data-testid="stLinkButton"] a {border-radius:11px;font-weight:650;border-color:var(--edge);transition:box-shadow .15s,background .15s;}
+button[kind="primary"],button[kind="primaryFormSubmit"] {background:var(--deep);color:white;border-color:var(--deep);box-shadow:0 2px 0 #233d3438;}
+button[kind="primaryFormSubmit"] {min-height:44px;}
+button[kind="primary"]:hover,button[kind="primaryFormSubmit"]:hover {background:var(--deep);color:white;filter:brightness(1.13);}
+/* The portrait decorates the real button so pointer, keyboard and touch share one action. */
+:is(.stFormSubmitButton, .st-key-entryfields .stButton, [class*="st-key-save-fin-"],
+    [class*="st-key-bookmark-"], [class*="st-key-outing-dimsum-"], [class*="st-key-outing-walk-"],
+    [class*="st-key-load-"], [class*="st-key-cap-"]) button {
+    position:relative;display:inline-flex;align-items:center;justify-content:center;
+    gap:8px;min-height:44px;padding:5px 15px 5px 10px;border-radius:18px;
+    &::before {
+        content:"";display:block;width:28px;height:28px;flex:none;
+        border-radius:50%;background:var(--button-tag) var(--button-dog) center 62%/105% auto no-repeat;
+        box-shadow:0 0 0 1px #35473930;transform-origin:50% 80%;transition:transform .18s ease-out;
+    }
+    & > span:has(> [data-testid="stIconMaterial"]) {display:none;}
+    &:focus-visible {outline:3px solid #ad721e;outline-offset:3px;}
+    &:focus-visible::before {transform:var(--pup-hello,none);}
+    @media (hover:hover) {&:enabled:hover::before {transform:var(--pup-hello,none);}}
+    &:enabled:active::before {transform:var(--pup-tap,none);}
+}
+:is(.stFormSubmitButton, .st-key-entryfields .stButton) button:is([kind="primary"],[kind="primaryFormSubmit"]) {
+    min-height:51px;gap:11px;padding:5px 40px;border-radius:17px;
+    background:var(--button-tag);color:#213c35;border:1.5px solid #3c574d;
+    box-shadow:0 3px 0 #3c574d;
+    & p {color:inherit;font-weight:730;}
+    &::before {width:34px;height:34px;background-color:#fff9ea;box-shadow:0 0 0 1px #58706480;}
+    &::after {
+        content:"";position:absolute;right:15px;top:50%;width:16px;height:16px;
+        transform:translateY(-50%) rotate(16deg);opacity:.55;pointer-events:none;
+        background:radial-gradient(ellipse at 50% 70%,currentColor 0 29%,transparent 34%),
+            radial-gradient(ellipse at 12% 47%,currentColor 0 9%,transparent 13%),
+            radial-gradient(ellipse at 33% 23%,currentColor 0 12%,transparent 16%),
+            radial-gradient(ellipse at 68% 23%,currentColor 0 12%,transparent 16%),
+            radial-gradient(ellipse at 88% 47%,currentColor 0 9%,transparent 13%);
+    }
+    &:enabled:hover {background:color-mix(in srgb,var(--button-tag) 85%,white);color:#213c35;filter:none;}
+    &:enabled:active {box-shadow:0 1px 0 var(--deep);}
+}
+[data-testid="stProgressBar"]>div>div {background:var(--deep);}
+[data-testid="stVegaLiteChart"] {overflow:hidden;}
+[data-testid="stDataFrame"] {border-radius:11px;overflow:hidden;}
+/* A compact trail itinerary and budget slip for generated outing plans. */
+.trail-stops {padding:0 0 0 12px!important;margin:0!important;list-style:none;}
+.trail-stops li {position:relative;padding:0 0 18px 19px!important;margin:0!important;border-left:2px dashed var(--edge);}
+.trail-stops li:last-child {border-color:transparent;padding-bottom:3px!important;}
+.trail-stops li::before {content:"";position:absolute;left:-6px;top:5px;height:10px;width:10px;background:var(--deep);border-radius:50%;box-shadow:0 0 0 3px var(--wash);}
+.trail-time {display:table;background:var(--wash);color:var(--deep);border-radius:7px;padding:2px 7px;font-size:12px;font-weight:680;margin-bottom:5px;}
+.trail-stops strong {font-size:16px;}.trail-stops p {margin:3px 0;font-size:14px;line-height:1.6;}
+.trail-stops a {color:var(--deep);font-size:13px;text-underline-offset:3px;}
+.trip-budget {margin:0;}.trip-budget>div {display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin-bottom:9px;}
+.trip-budget dt,.trip-budget dd {margin:0;font-size:14px;}.trip-budget dd {font-weight:700;}
+.budget-bar {grid-column:1/-1;line-height:8px;}
+.budget-bar progress {width:100%;height:6px;appearance:none;border:0;border-radius:6px;background:var(--wash);overflow:hidden;}
+.budget-bar progress::-webkit-progress-bar {background:var(--wash);}
+.budget-bar progress::-webkit-progress-value {background:var(--deep);border-radius:6px;}
+.budget-bar progress::-moz-progress-bar {background:var(--deep);border-radius:6px;}
+.finance-allocation {margin:4px 0 0;padding:12px 14px;border-radius:12px;background:var(--paper);}
+.allocation-stripe {display:flex;gap:2px;width:100%;height:9px;overflow:hidden;border-radius:8px;}
+.finance-allocation ul {display:flex;gap:6px 18px;flex-wrap:wrap;padding:0;margin:9px 0 0;list-style:none;}
+.finance-allocation li {display:inline-flex;align-items:center;flex-wrap:wrap;gap:5px;font-size:13px;color:var(--ink);}
+.finance-allocation i {width:8px;height:8px;border-radius:50%;}
+.finance-allocation b {font-variant-numeric:tabular-nums;}
+@media (max-width:710px) {
+    [data-testid="stMainBlockContainer"] {padding:10px 9px 35px;}
+    .st-key-journalnav [role="radiogroup"] {gap:5px;}
+    .st-key-journalnav [role="radiogroup"] label {padding:4px 2px;gap:5px;min-height:46px;border-radius:13px;}
+    .st-key-journalnav [role="radiogroup"] label p {font-size:13px;}.st-key-journalnav [role="radiogroup"] label::before {width:29px;height:29px;}
+    .st-key-journalentry {--entry-inset:14px;padding:var(--entry-inset) var(--entry-inset) 0;border-radius:17px;}
+    .st-key-journalentry>[data-testid="stHorizontalBlock"] {flex-wrap:wrap;row-gap:var(--entry-inset);}
+    .st-key-journalentry>[data-testid="stHorizontalBlock"]>[data-testid="stColumn"] {width:100%!important;min-width:0!important;flex:1 1 100%;}
+    [data-testid="stMainBlockContainer"] .st-key-pagepet {
+        display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);
+        width:calc(100% + var(--entry-inset) + var(--entry-inset));max-width:none;
+        margin-inline:calc(0px - var(--entry-inset));align-items:center;gap:0;padding:0;
+        background-position:center 78%;border:0;border-top:1px solid #695a4529;
+        border-radius:0 0 16px 16px;box-shadow:none;
+    }
+    .st-key-pagepet iframe {height:clamp(82px,19vw,124px);aspect-ratio:auto;}
+    .pet-tip summary {min-height:44px;}
+    .pet-tip[open] {padding-block:6px;}
+    .card-title {gap:8px;}.card-glyph {width:29px;height:29px;}
+    .st-key-journalpaper [data-testid="stHorizontalBlock"]:has(>[data-testid="stColumn"] [data-testid="stMetric"]) {gap:6px;}
+    .st-key-journalpaper [data-testid="stHorizontalBlock"]>[data-testid="stColumn"]:has(>[data-testid="stVerticalBlockBorderWrapper"]>[data-testid="stVerticalBlock"]>[data-testid="stElementContainer"]:only-child>[data-testid="stMetric"]) {width:auto!important;min-width:0!important;flex:1 1 145px;}
+    .st-key-journalpaper [data-testid="stMetric"] {padding:10px 12px;}
+    [data-testid="stMetricValue"] {font-size:20px;}
+}
+@media (max-width:450px) {
+    .st-key-journalentry .card-title {font-size:22px!important;}
+}
+@media(prefers-reduced-motion:reduce) {
+    :root {--pup-hello:none!important;--pup-tap:none!important;}
+    *,*::before,*::after {animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+    .st-key-journalnav [role="radiogroup"] label:hover::before {transform:none;}
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 42,
+  "rounds": 2,
+  "per_round": 10,
+  "method": "fedprox",
+  "scheduler": "adaptive",
+  "iid": false,
+  "dropout": 0.1,
+  "dp": true,
+  "epsilon_limit": 18,
+  "minimum": 2
+}

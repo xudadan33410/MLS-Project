@@ -1,0 +1,78 @@
+{
+  "test": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "unseen": {
+    "accuracy": 0.7493589743589744,
+    "macro_f1": 0.7433718686692159
+  },
+  "config": {
+    "seed": 42,
+    "rounds": 30,
+    "per_round": 10,
+    "method": "fedavg",
+    "scheduler": "random",
+    "iid": false,
+    "dropout": 0.1,
+    "dp": false,
+    "epsilon_limit": 18,
+    "minimum": 2
+  },
+  "feature_version": 2,
+  "local_only": {
+    "accuracy": 0.3818554131054131,
+    "macro_f1": 0.2723620116299319
+  },
+  "unseen_local": {
+    "accuracy": 0.2776175213675214,
+    "macro_f1": 0.1782639366193043
+  },
+  "local_only_protocol": {
+    "averaging": "unweighted_device_mean",
+    "evaluated_clients": 24,
+    "trained_clients": 21,
+    "completed_fits": 265,
+    "total_local_epochs": 265,
+    "dp": false,
+    "workload": "same_completed_client_fits",
+    "splits": "same_global_holdouts"
+  },
+  "quantization": {
+    "FP32": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "bytes": 53136,
+      "single_cpu_ms": 0.006292015314102173
+    },
+    "INT8": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "bytes": 16128,
+      "single_cpu_ms": 0.03762519918382168
+    }
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "privacy_delta": null,
+  "total_payload_bytes": 28986760,
+  "mean_sim_seconds": 5.9320028287731335,
+  "p95_sim_seconds": 6.79429765287436,
+  "first_validation_f1_at_070": 7,
+  "successful_rounds": 30,
+  "last": {
+    "round": 30,
+    "accuracy": 0.9914529914529915,
+    "macro_f1": 0.9912369175775162,
+    "selected": 10,
+    "completed": 10,
+    "aggregated": true,
+    "sim_seconds": 6.79429765287436,
+    "payload_bytes": 1026080,
+    "host_wall_seconds": 0.01723941694945097,
+    "fairness": 0.8319709032319211,
+    "max_epsilon": null
+  }
+}

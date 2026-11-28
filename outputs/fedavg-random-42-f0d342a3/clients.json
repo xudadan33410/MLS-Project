@@ -1,0 +1,6542 @@
+[
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.11,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.35,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.7,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.77,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.91,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.59,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 40.43,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 40.32,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 43.25,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.6,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.35,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.77,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.75,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.59,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 40.43,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 40.13,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 43.1,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.6,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.35,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.53,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.59,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.48,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 40.05,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.94,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 43.1,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.6,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.35,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.53,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.59,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.38,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 39.67,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.76,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.95,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.04,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.28,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.59,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.27,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 39.29,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.57,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.8,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.74,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.04,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 30.3,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.59,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.16,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 39.29,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.57,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.28,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.66,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.74,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.47,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.04,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 29.85,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.44,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.16,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 39.29,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.57,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.44,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.12,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.66,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.43,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.24,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.04,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 29.85,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.44,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.16,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 38.91,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.57,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.44,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.12,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.43,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.01,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.04,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 29.4,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.44,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.06,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 38.91,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.57,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.33,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.12,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.43,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 21.01,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.79,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 29.4,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.44,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.06,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 38.53,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.38,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.33,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.96,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 51.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.12,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.78,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 29.4,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.44,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.95,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 38.15,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.38,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.33,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.96,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.98,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.1,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.12,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.55,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 28.95,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.95,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.77,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.19,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.22,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.8,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.98,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.59,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.81,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.55,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 28.51,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.95,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.77,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.19,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.11,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.63,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.98,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.08,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.81,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.55,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 28.06,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.95,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.39,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 39.01,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.11,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.63,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.51,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.82,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.57,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.51,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.55,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.85,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.39,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.82,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.11,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.63,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.36,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.82,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.57,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.51,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.55,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.85,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.01,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.63,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.11,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.47,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.36,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.65,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.07,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.51,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.32,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.55,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.28,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.85,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 37.01,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.45,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.0,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.47,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.21,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.65,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.07,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.51,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.32,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.3,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.12,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.85,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 36.63,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.26,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.0,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.47,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.21,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.56,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.51,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 20.09,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.3,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.12,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.74,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 36.63,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.0,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.47,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.21,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.56,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.2,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.86,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.3,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.97,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.74,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 36.25,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.89,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.47,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.21,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.56,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.2,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.63,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.3,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.97,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.74,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 36.25,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.77,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.31,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 42.07,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.05,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.2,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.4,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.3,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.97,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.74,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 36.25,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.77,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.31,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.48,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.54,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 17.2,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.4,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.05,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.81,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.63,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 35.87,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.31,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.54,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.89,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.17,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.81,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.61,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.81,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.53,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 35.49,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 48.14,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.04,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.58,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.17,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.56,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.17,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.65,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.42,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 35.49,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 38.07,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.98,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.32,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 14.53,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.28,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.17,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.56,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 26.72,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.65,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.31,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 35.49,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.88,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.98,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 14.53,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 16.28,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.17,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.56,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 26.72,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.5,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.31,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 35.11,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.88,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.66,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.98,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 14.02,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.97,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 19.17,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.32,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 26.72,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.5,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.31,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 34.73,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.7,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.98,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.92,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 13.51,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.97,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.94,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.07,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 26.72,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.5,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.31,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 34.35,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.7,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "disconnected",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.82,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.77,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 50.15,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ],
+  [
+    {
+      "cid": 0,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 22.77,
+      "epsilon": null
+    },
+    {
+      "cid": 1,
+      "device": "手机",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 13.01,
+      "epsilon": null
+    },
+    {
+      "cid": 2,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.21,
+      "epsilon": null
+    },
+    {
+      "cid": 3,
+      "device": "手机",
+      "status": "resource_limit",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 27.83,
+      "epsilon": null
+    },
+    {
+      "cid": 4,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 15.97,
+      "epsilon": null
+    },
+    {
+      "cid": 5,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.94,
+      "epsilon": null
+    },
+    {
+      "cid": 6,
+      "device": "手机",
+      "status": "available",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 18.07,
+      "epsilon": null
+    },
+    {
+      "cid": 7,
+      "device": "手机",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 26.72,
+      "epsilon": null
+    },
+    {
+      "cid": 8,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 46.5,
+      "epsilon": null
+    },
+    {
+      "cid": 9,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.21,
+      "epsilon": null
+    },
+    {
+      "cid": 10,
+      "device": "平板",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "INT8",
+      "battery": 34.35,
+      "epsilon": null
+    },
+    {
+      "cid": 11,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.7,
+      "epsilon": null
+    },
+    {
+      "cid": 12,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 37.55,
+      "epsilon": null
+    },
+    {
+      "cid": 13,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 47.66,
+      "epsilon": null
+    },
+    {
+      "cid": 14,
+      "device": "平板",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 41.77,
+      "epsilon": null
+    },
+    {
+      "cid": 15,
+      "device": "平板",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 49.98,
+      "epsilon": null
+    },
+    {
+      "cid": 16,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 56.44,
+      "epsilon": null
+    },
+    {
+      "cid": 17,
+      "device": "PC",
+      "status": "available",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 97.43,
+      "epsilon": null
+    },
+    {
+      "cid": 18,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.8,
+      "epsilon": null
+    },
+    {
+      "cid": 19,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 66.1,
+      "epsilon": null
+    },
+    {
+      "cid": 20,
+      "device": "PC",
+      "status": "offline",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 95.4,
+      "epsilon": null
+    },
+    {
+      "cid": 21,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 77.93,
+      "epsilon": null
+    },
+    {
+      "cid": 22,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 83.24,
+      "epsilon": null
+    },
+    {
+      "cid": 23,
+      "device": "PC",
+      "status": "completed",
+      "epochs": 1,
+      "inference": "FP32",
+      "battery": 72.17,
+      "epsilon": null
+    }
+  ]
+]
