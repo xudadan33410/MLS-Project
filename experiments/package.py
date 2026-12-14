@@ -18,7 +18,7 @@ def package(output):
                 if path.is_file() and "__pycache__" not in path.parts and path.name not in {".DS_Store","package.py"}:
                     z.write(path, Path("code")/path.relative_to(ROOT))
         z.write(ROOT/"docs/README.md", "code/docs/README.md")
-        z.write(ROOT/"README.md", "code/README.md")
+        z.write(ROOT/"docs/Archive_Code_README.md", "code/README.md")
         z.write(ROOT/"requirements.txt", "code/requirements.txt")
         for path in sorted((ROOT/"evidence").rglob("*")):
             if path.is_file() and path.name != ".DS_Store":

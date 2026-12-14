@@ -17,11 +17,11 @@ E = ROOT / "evidence"
 D = json.loads((E/"dashboard.json").read_text())["cases"]
 R = json.loads((E/"reliability.json").read_text())
 base = D["random-42"]
-green = colors.HexColor("#14665A")
-ink = colors.HexColor("#102E35")
-muted = colors.HexColor("#45636A")
-pale = colors.HexColor("#E4F1EC")
-orange = colors.HexColor("#A44829")
+headline_config = base["config"]
+privacy_caption = (
+    f"Secure aggregation {'on' if headline_config['secure'] else 'off'}. "
+    f"Differential privacy {'on' if headline_config['dp'] else 'off'}."
+)
 W,H = A4
 margin = 44
 c = Canvas(str(ROOT/"FinalReport.pdf"), pagesize=A4)
@@ -29,65 +29,70 @@ c.setTitle("Where's My Money? | Federated edge intelligence")
 pageno = 0
 
 
-def label(x,y,t,sz=10,col=muted,font="Helvetica"):
-    c.setFillColor(col); c.setFont(font,sz); c.drawString(x,y,t)
+def text_at(x, y, text, size=10, color=colors.black, font="Helvetica"):
+    c.setFillColor(color)
+    c.setFont(font, size)
+    c.drawString(x, y, text)
 
 
-def start(section,title,subtitle):
-    global pageno,y
+def start(section, title, subtitle):
+    global pageno, y
     pageno += 1
-    label(margin,H-44,"POCKET JOURNAL   /   SYSTEMS STUDY",10,green,"Helvetica-Bold")
-    c.setStrokeColor(green); c.line(margin,H-57,W-margin,H-57)
-    label(margin,H-86,section.upper(),10,muted,"Helvetica-Bold")
-    label(margin,H-125,title,26,ink,"Helvetica-Bold")
-    y=H-143
-    para(subtitle,13,18,green)
-    c.setStrokeColor(pale); c.line(margin,43,W-margin,43)
-    label(margin,28,"FEDERATED EDGE INTELLIGENCE   /   COMPREHENSIVE SIMULATION",8)
-    label(W-67,28,f"{pageno:02d} / 08",8)
+    text_at(margin, H-43, "Pocket Journal  /  Federated edge intelligence", 10)
+    text_at(margin, H-84, section, 12, font="Helvetica-Bold")
+    text_at(margin, H-119, title, 26, font="Times-Bold")
+    y = H-136
+    para(subtitle, 12.5, 17)
+    text_at(margin, 29, "Pocket Journal  /  Technical report", 9)
+    c.setFont("Helvetica", 9)
+    c.drawRightString(W-margin, 29, f"{pageno} / 8")
 
 
-def para(t,size=11,leading=16,col=ink):
+def para(t, size=11.5, leading=16):
     global y
-    q=Paragraph(t,ParagraphStyle("body",fontName="Helvetica",fontSize=size,leading=leading,textColor=col))
-    w,h=q.wrap(W-2*margin,999); y-=h; q.drawOn(c,margin,y); y-=10
+    q = Paragraph(t, ParagraphStyle("body", fontName="Times-Roman", fontSize=size,
+                                    leading=leading, textColor=colors.black))
+    _, height = q.wrap(W-2*margin, 999)
+    y -= height
+    q.drawOn(c, margin, y)
+    y -= 10
 
 
 def head(t):
     global y
-    y-=12;label(margin,y,t,15,green,"Helvetica-Bold");y-=9
+    y -= 13
+    text_at(margin, y, t, 14, font="Helvetica-Bold")
+    y -= 8
 
 
 def table(headers, rows, widths=None):
     global y
-    widths=widths or [(W-2*margin)/len(headers)]*len(headers)
-    def cell(v,h):
-        return Paragraph(escape(str(v)),ParagraphStyle("cell",fontName="Helvetica-Bold" if h else "Helvetica",
-            fontSize=10,leading=13,textColor=colors.white if h else ink))
-    t=Table([[cell(v,i==0) for v in row] for i,row in enumerate([headers,*rows])],colWidths=widths)
-    t.setStyle(TableStyle([("BACKGROUND",(0,0),(-1,0),green),("ROWBACKGROUNDS",(0,1),(-1,-1),[pale,colors.white]),
-        ("VALIGN",(0,0),(-1,-1),"TOP"),("TOPPADDING",(0,0),(-1,-1),7),("BOTTOMPADDING",(0,0),(-1,-1),7)]))
-    _,h=t.wrap(W-2*margin,999);y-=h;t.drawOn(c,margin,y);y-=13
+    widths = widths or [(W-2*margin)/len(headers)] * len(headers)
+    def cell(value, header):
+        style = ParagraphStyle("cell", fontName="Helvetica-Bold" if header else "Helvetica",
+                               fontSize=10, leading=14, textColor=colors.black)
+        return Paragraph(escape(str(value)), style)
+    data = [[cell(v, i == 0) for v in row] for i, row in enumerate([headers, *rows])]
+    t = Table(data, colWidths=widths)
+    t.setStyle(TableStyle([
+        ("LINEABOVE", (0,0), (-1,0), .7, colors.black),
+        ("LINEBELOW", (0,0), (-1,0), .4, colors.black),
+        ("LINEBELOW", (0,-1), (-1,-1), .7, colors.black),
+        ("VALIGN", (0,0), (-1,-1), "TOP"),
+        ("TOPPADDING", (0,0), (-1,-1), 6),
+        ("BOTTOMPADDING", (0,0), (-1,-1), 6),
+    ]))
+    _, height = t.wrap(W-2*margin, 999)
+    y -= height
+    t.drawOn(c, margin, y)
+    y -= 14
 
 
 def end(source):
-    global y
-    if y<62: raise RuntimeError(f"Report p{pageno}: content overflow ({y})")
-    label(margin,56,source,8);c.showPage()
-
-
-def graph(rows):
-    global y
-    left,right=margin+32,W-margin-12
-    bottom,top=y-107,y-9
-    for v in (0,.5,1):
-        yy=bottom+(top-bottom)*v;c.setStrokeColor(pale);c.line(left,yy,right,yy);label(margin,yy-3,f"{v:.1f}",9)
-    path=c.beginPath()
-    for i,r in enumerate(rows):
-        xx=left+(right-left)*i/(len(rows)-1);yy=bottom+(top-bottom)*r["macro_f1"]
-        (path.lineTo if i else path.moveTo)(xx,yy)
-    c.setStrokeColor(green);c.setLineWidth(2);c.drawPath(path);c.setLineWidth(1)
-    label(left,bottom-14,"Round 1",8);label(right-38,bottom-14,"Round 30",8);y=bottom-29
+    if y < 63:
+        raise RuntimeError(f"Report p{pageno}: content overflow ({y})")
+    text_at(margin, 54, source, 8)
+    c.showPage()
 
 
 def trace(case):
@@ -117,8 +122,8 @@ para("The generator creates ten expense categories with English and Chinese alia
 para("Non-IID assignment draws category-specific Dirichlet proportions (concentration 0.45); seed 42 gives 69 to 534 training examples per device at the 24-client scale. The architecture uses a 256-dimensional hashed representation, a 48-unit hidden layer, ReLU and ten outputs. The same feature version and label order must accompany each graph.")
 head("The two data paths")
 table(["Local journal","Federated experiment"],[
-    ["Receipt text > device model > suggested category > user confirmation > local SQLite",
-     "Synthetic client partitions > local training > two share collectors > global model > device inference graphs"]])
+    ["The device suggests a category. After the owner confirms it, the journal saves the receipt in local SQLite.",
+     "Clients train on synthetic purchases. Two collectors sum their shares. The coordinator builds a global model for device inference."]])
 end("Implementation: src/mls/data/transactions.py, src/mls/models/classifier.py, app/lab.py")
 
 start("03   Implementation","Coordinating unequal devices","Two advanced features connect changing device conditions to visible runtime behavior.")
@@ -159,14 +164,19 @@ para("The runtime loads INT8 below 64 MiB available memory or below 20% battery.
 para("The benchmark warms each eager model with 20 calls and reports the median of 101 single-item forwards on one CPU thread. The footprint advantage is clear. For this small input the eager INT8 call was slower on the measured host. Graph packaging adds overhead, so the deployable graph and serialized state have separate size rows. Device time and energy savings would require measurements on actual devices.")
 end("Evidence: models/metadata.json, results/runs/random-42/deployment.json and summary.json")
 
-start("06   Model evaluation","Where federation helps","The strongest evidence comes from holding out merchants and matching local training work.")
+start("06   Model evaluation","Where federation helps",
+      f"{headline_config['clients']} simulated devices, {headline_config['rounds']} FedAvg rounds. {privacy_caption}")
 table(["Seed 42, 30 rounds","Independent devices","Global model"],[
 ["Known merchants: accuracy",f"{base['local_only']['accuracy']:.1%}",f"{base['test']['accuracy']:.1%}"],
 ["Unseen merchants: accuracy",f"{base['unseen_local']['accuracy']:.1%}",f"{base['unseen']['accuracy']:.1%}"],
 ["Unseen merchants: macro-F1",f"{base['unseen_local']['macro_f1']:.3f}",f"{base['unseen']['macro_f1']:.3f}"]],[230,145,W-2*margin-375])
 para("Each independent model starts from the global initialization and replays that client's completed local workload without sharing. Both methods use identical global holdouts. Independent scores are averaged across all 24 devices, including the three that never completed a fit. The 21 active devices completed 265 fits. This measures a deployment with uneven participation; it does not isolate an advantage over the best individual device.")
 head("Validation macro-F1 through 30 rounds")
-graph(trace("random-42"))
+milestones = [row for row in trace("random-42") if row["round"] in (1, 7, 15, 30)]
+table(["Validation metric", *[f"Round {r['round']}" for r in milestones]],
+      [["Macro-F1", *[f"{r['macro_f1']:.3f}" for r in milestones]],
+       ["Accuracy", *[f"{r['accuracy']:.1%}" for r in milestones]]],
+      [139] + [(W-2*margin-139)/4] * 4)
 para("The global model first crossed validation macro-F1 0.70 in round 7. On familiar merchants, a keyword rule also reached perfect accuracy because it knows the generator vocabulary. Unseen-merchant performance is the more demanding measure. Even this holdout shares purchase vocabulary with training, so production accuracy remains unknown.")
 head("Eight-round privacy and algorithm controls")
 para("With matched seed, fleet, schedule and secure aggregation, enabling DP changed ordinary test accuracy from %.1f%% to %.1f%% and unseen macro-F1 from %.3f to %.3f. The private run reached peak epsilon %.2f at delta 1e-5. FedProx without DP achieved %.1f%% ordinary accuracy in the same eight-round setting. Private noise is freshly sampled; one private run illustrates a trade-off without establishing a confidence interval."%(100*D["privacy-off"]["test"]["accuracy"],100*D["privacy-on"]["test"]["accuracy"],D["privacy-off"]["unseen"]["macro_f1"],D["privacy-on"]["unseen"]["macro_f1"],D["privacy-on"]["last"]["max_epsilon"],100*D["fedprox"]["test"]["accuracy"]))
@@ -208,6 +218,16 @@ end("Environment details, pinned packages and reproduction commands accompany th
 c.save()
 
 # Audience edition. PDF is the local slide format specified for this project.
+green = colors.HexColor("#14665A")
+ink = colors.HexColor("#102E35")
+muted = colors.HexColor("#45636A")
+pale = colors.HexColor("#E4F1EC")
+
+
+def label(x, y, t, sz=10, col=muted, font="Helvetica"):
+    text_at(x, y, t, sz, col, font)
+
+
 SW,SH=864,486
 c=Canvas(str(ROOT/"FinalPresentation.pdf"),pagesize=(SW,SH))
 c.setTitle("Where's My Money? | Pocket Journal")
@@ -260,7 +280,8 @@ for i,(t,v,color) in enumerate(vals):
     yy=280-i*79
     label(44,yy+10,t,16,ink);c.setFillColor(pale);c.rect(236,yy,435,27,fill=1,stroke=0)
     c.setFillColor(color);c.rect(236,yy,435*v,27,fill=1,stroke=0);label(687,yy+4,f"{v:.1%}",21,color,"Helvetica-Bold")
-copy("Correct classifications on 1,560 synthetic receipts from held-out merchants. Same training workload, 24 simulated devices, 30 rounds.",44,132,744,17)
+copy("Accuracy on 1,560 synthetic receipts from held-out merchants. Both approaches used the same local training workload.",44,143,744,16)
+copy(f"{headline_config['clients']} devices, {headline_config['rounds']} rounds. {privacy_caption}",44,85,754,14,muted)
 c.showPage()
 
 slide(5,"Device choice","A smaller file for constrained devices")
