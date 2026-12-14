@@ -95,6 +95,72 @@ def end(source):
     c.showPage()
 
 
+def architecture_figure():
+    """Native vector artwork. The different arrow directions also work in grayscale."""
+    global y
+    height = 210
+    c.saveState()
+    c.translate(margin, y - height)
+    journal = colors.HexColor("#E6F1EC")
+    training = colors.HexColor("#EAF1F7")
+    stroke = colors.HexColor("#536C74")
+
+    def node(x, bottom, width, title, detail, fill):
+        c.setLineWidth(.7)
+        c.setStrokeColor(stroke)
+        c.setFillColor(fill)
+        c.roundRect(x, bottom, width, 40, 5, fill=1, stroke=1)
+        c.setFillColor(colors.black)
+        c.setFont("Helvetica-Bold", 10.5)
+        c.drawCentredString(x + width/2, bottom + 24, title)
+        c.setFont("Helvetica", 9.5)
+        c.drawCentredString(x + width/2, bottom + 9, detail)
+
+    def arrow(points):
+        c.setStrokeColor(stroke)
+        c.setFillColor(stroke)
+        c.setLineWidth(1.2)
+        line = c.beginPath()
+        line.moveTo(*points[0])
+        for x, yy in points[1:]:
+            line.lineTo(x, yy)
+        c.drawPath(line)
+        x0, y0 = points[-2]
+        x1, y1 = points[-1]
+        length = ((x1-x0)**2 + (y1-y0)**2)**.5
+        dx, dy = (x1-x0)/length, (y1-y0)/length
+        tip = c.beginPath()
+        tip.moveTo(x1, y1)
+        tip.lineTo(x1-6*dx+3*dy, y1-6*dy-3*dx)
+        tip.lineTo(x1-6*dx-3*dy, y1-6*dy+3*dx)
+        tip.close()
+        c.drawPath(tip, stroke=0, fill=1)
+
+    text_at(0, 198, "On-device journal", 11, font="Helvetica-Bold")
+    node(0, 145, 125, "Local ledger", "Save confirmed receipt", journal)
+    node(181, 145, 142, "User review", "Confirm or edit category", journal)
+    node(375, 145, 132, "Receipt classifier", "Read local receipt text", journal)
+    arrow([(375, 165), (323, 165)])
+    arrow([(181, 165), (125, 165)])
+
+    text_at(0, 113, "Simulated federated training", 11, font="Helvetica-Bold")
+    node(0, 35, 125, "Edge clients", "Train on synthetic receipts", training)
+    node(181, 60, 142, "Collector A", "Sum first shares", training)
+    node(181, 5, 142, "Collector B", "Sum second shares", training)
+    node(375, 35, 132, "Coordinator", "Combine cohort sums", training)
+    for row_y in (80, 25):
+        arrow([(125,55), (148,55), (148,row_y), (181,row_y)])
+        arrow([(323,row_y), (349,row_y), (349,55), (375,55)])
+    arrow([(441,75), (441,145)])
+    c.setFillColor(colors.black)
+    c.setFont("Helvetica", 9.5)
+    c.drawRightString(432, 112, "Export FP32 or INT8")
+    c.restoreState()
+    y -= height
+    para("Figure 1. The shared model reaches the journal as an inference graph. "
+         "Personal receipts stay in the local ledger.", 10.5, 14)
+
+
 def trace(case):
     return [json.loads(x) for x in (E/"runs"/case/"rounds.jsonl").read_text().splitlines()]
 
@@ -112,18 +178,12 @@ para("The immediate beneficiary is someone who records purchases across language
 end("Evidence: results/runs/random-42/summary.json, models/, results/reliability.json")
 
 start("02   System architecture","From a purchase to a shared model","The journal and the training simulator have separate data paths.")
-table(["Stage","Data movement and responsibility"],[
-["1  Device input","Synthetic purchases are partitioned across clients. Real demo receipts stay in the local ledger. Raw receipt text is absent from training messages."],
-["2  Coordinator","Publishes a shared model, selects eligible clients and waits for this round's cohort. The validation split provides round-by-round feedback."],
-["3  Client and collectors","Each successful client trains locally. In secure mode it sends one additive share to each collector. Each collector returns only its cohort sum."],
-["4  Model delivery","The coordinator reconstructs a weighted mean and exports CPU inference graphs. A device profile selects precision; the journal stores the user-confirmed category."]],[136,W-2*margin-136])
+architecture_figure()
+head("One training round")
+para("The coordinator selects eligible devices and distributes the current model. Each device trains on its own synthetic purchases. In secure mode, it splits its sample-weighted update between the two collectors. When enough devices finish both uploads, the coordinator combines the cohort sums to update the global model. The validation split tracks progress after each round.")
 head("Workload and partitioning")
 para("The generator creates ten expense categories with English and Chinese aliases. The seed-42 split contains 4,992 training, 468 validation, 468 ordinary test and 1,560 unseen-merchant records. Merchant aliases for the final merchant in each category are reserved in both languages. The ordinary test reserves templates from known merchants. Training includes examples with the purpose but no merchant.")
 para("Non-IID assignment draws category-specific Dirichlet proportions (concentration 0.45); seed 42 gives 69 to 534 training examples per device at the 24-client scale. The architecture uses a 256-dimensional hashed representation, a 48-unit hidden layer, ReLU and ten outputs. The same feature version and label order must accompany each graph.")
-head("The two data paths")
-table(["Local journal","Federated experiment"],[
-    ["The device suggests a category. After the owner confirms it, the journal saves the receipt in local SQLite.",
-     "Clients train on synthetic purchases. Two collectors sum their shares. The coordinator builds a global model for device inference."]])
 end("Implementation: src/mls/data/transactions.py, src/mls/models/classifier.py, app/lab.py")
 
 start("03   Implementation","Coordinating unequal devices","Two advanced features connect changing device conditions to visible runtime behavior.")
