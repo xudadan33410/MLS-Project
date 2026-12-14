@@ -1,4 +1,6 @@
-"""Single-process Flower client/strategy simulation with explicit edge costs."""
+"""Synchronous edge simulator with Flower clients and optional private sum collectors."""
+from contextlib import nullcontext
+import fcntl
 import json
 import math
 import random
@@ -19,6 +21,8 @@ from torch.utils.data import DataLoader, TensorDataset
 from mls.data.transactions import generate
 from mls.devices.simulator import fleet, inference_version, workload
 from mls.models.classifier import FEATURE_VERSION, benchmark, evaluate, model, quantize, rule, scores, tensors
+from mls.models.deployment import EdgeRuntime, export_models
+from mls.privacy.aggregation import SumCollectors
 from mls.privacy.training import DELTA, RDPAccountant, privatize, projected
 
 
@@ -34,11 +38,18 @@ class Config:
     dp: bool = False
     epsilon_limit: float = 18
     minimum: int = 2
+    clients: int = 24
+    secure: bool = False
+    partial_dropout: float = 0.
 
     def __post_init__(self):
         if self.method not in ("fedavg", "fedprox") or self.scheduler not in ("adaptive", "random"):
             raise ValueError("Unknown method or scheduler")
-        if not (1 <= self.minimum <= self.per_round <= 24 and self.rounds > 0 and 0 <= self.dropout <= 1 and self.epsilon_limit > 0):
+        if self.clients not in range(3, 97, 3) or not 0 <= self.partial_dropout <= 1:
+            raise ValueError("use 3..96 clients in equal device groups and a valid dropout probability")
+        if (self.secure and self.minimum < 2) or (self.partial_dropout and not self.secure):
+            raise ValueError("invalid secure aggregation settings")
+        if not (1 <= self.minimum <= self.per_round <= self.clients and self.rounds > 0 and 0 <= self.dropout <= 1 and self.epsilon_limit > 0):
             raise ValueError("Invalid participation, privacy budget, or round settings")
 
 
@@ -56,6 +67,10 @@ class Client(NumPyClient):
     def __init__(self, data, account=None):
         self.data = TensorDataset(*data)
         self.account = account
+
+    def fit_secure(self, parameters, config, collectors, cid, partial):
+        trained, examples, _ = self.fit(parameters, config)
+        return collectors.send_from_client(cid, trained, examples, second_share=not partial)
 
     def fit(self, parameters, config):
         net = model()
@@ -105,22 +120,35 @@ def independent_models(local, initial, schedule, splits, dp=False):
             for name, rows in measured.items()}
 
 
-def simulate(cfg, root=Path("outputs"), on_round=None):
-    path = Path(root) / f'{cfg.method}-{cfg.scheduler}-{cfg.seed}-{uuid4().hex[:8]}'
-    path.mkdir(parents=True)
-    write_json(path/"config.json", asdict(cfg))
+def simulate(cfg, root=Path("outputs"), on_round=None, *, resume=None, stop_after=None):
+    """On a controlled pause return (run directory, None). Resume from a committed round."""
+    path = Path(resume) if resume else Path(root) / f'{cfg.method}-{cfg.scheduler}-{cfg.seed}-{uuid4().hex[:8]}'
+    if not resume:
+        path.mkdir(parents=True)
+        write_json(path/"config.json", asdict(cfg))
+    with (path/"run.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        if resume and (json.loads((path/"config.json").read_text()) != asdict(cfg) or (path/"summary.json").exists()):
+            raise ValueError("resume requires the same configuration and an unfinished run")
+        context = SumCollectors(cfg.minimum, cfg.per_round) if cfg.secure else nullcontext()
+        with context as collectors:
+            return _run(cfg, path, on_round, resume, stop_after, collectors)
+
+
+def _run(cfg, path, on_round, resume, stop_after, collectors):
     torch.set_num_threads(1)
     torch.manual_seed(cfg.seed)
-    data = generate(cfg.seed, iid=cfg.iid)
+    data = generate(cfg.seed, clients=cfg.clients, iid=cfg.iid)
     local = [tensors(rows) for rows in data.clients]
     val, test, unseen = map(tensors, (data.validation, data.test, data.unseen))
     net = model()
     initial = weights(net)
-    devices = fleet(random.Random(cfg.seed))
+    devices = fleet(random.Random(cfg.seed), cfg.clients)
+    nominal_bandwidth = [d.mbps for d in devices]
     strategy = FedProx(proximal_mu=.05) if cfg.method=="fedprox" else FedAvg()
     accounts = [RDPAccountant() if cfg.dp else None for _ in devices]
     eps = [0.0]*len(devices)
-    clients = [Client(ds, account).to_client() for ds, account in zip(local, accounts)]
+    clients = [Client(ds, account) for ds, account in zip(local, accounts)]
     size = sum(p.nbytes for p in initial)
     rows, details = [], []
     forecast = {}
@@ -130,12 +158,34 @@ def simulate(cfg, root=Path("outputs"), on_round=None):
     training_rng = torch.get_rng_state()
     if cfg.dp:
         torch.manual_seed(secrets.randbits(63))
-    for rnd in range(1, cfg.rounds+1):
+    checkpoint = path / "checkpoint.pt"
+    pending = path / "private-round.pending"
+    if resume:
+        saved = torch.load(checkpoint, weights_only=True, map_location="cpu")
+        rows, details, schedule = saved["rows"], saved["details"], saved["schedule"]
+        if pending.exists() and int(pending.read_text()) > len(rows):
+            raise ValueError("private round interrupted before accounting commit; resume refused")
+        net.load_state_dict(saved["model"])
+        if not cfg.dp:
+            torch.set_rng_state(saved["rng"])
+        for i, d in enumerate(devices):
+            d.battery, d.completed, eps[i] = saved["devices"][i]
+            if cfg.dp:
+                accounts[i].history = saved["account_history"][i]
+        (path/"rounds.jsonl").write_text("".join(json.dumps(r)+"\n" for r in rows))
+    for rnd in range(len(rows)+1, cfg.rounds+1):
+        if cfg.dp:
+            pending.write_text(str(rnd))
         t0 = time.perf_counter()
         rng = random.Random(cfg.seed+1009*rnd)
-        online = [rng.random() < (.86, .94, .99)[d.cid//8] for d in devices]
+        online = [rng.random() < (.86, .94, .99)[d.cid//(cfg.clients//3)] for d in devices]
         # Common random outage severities across policies and dropout scenarios.
         outage_draw = [rng.random() for _ in devices]
+        # A reproducible synthetic link trace combines jitter and periodic congestion.
+        link_rng = random.Random(cfg.seed + 811*rnd)
+        for d in devices:
+            congestion = .40 if (rnd + d.cid//(cfg.clients//3)) % 7 == 0 else 1.
+            d.mbps = nominal_bandwidth[d.cid] * congestion * link_rng.uniform(.8, 1.2)
         pool, info = [], []
         for d in devices:
             epochs = workload(d, cfg.scheduler)
@@ -154,7 +204,8 @@ def simulate(cfg, root=Path("outputs"), on_round=None):
                 if forecast[key] > cfg.epsilon_limit:
                     eligible = "privacy_limit"
             info.append(dict(cid=d.cid, device=d.kind, status=eligible, epochs=epochs,
-                             inference=inference_version(d)))
+                             inference=inference_version(d), link_mbps=round(d.mbps, 3),
+                             memory_mib=d.memory, examples_per_s=round(d.speed,2)))
             if eligible == "available":
                 pool.append(d)
         if cfg.scheduler == "adaptive":
@@ -167,44 +218,77 @@ def simulate(cfg, root=Path("outputs"), on_round=None):
             rng.shuffle(pool)
         selected = pool[:cfg.per_round]
         results, durations, byte_count = [], [], 0
-        payload = ndarrays_to_parameters(weights(net))
+        completed = []
+        partial_draw = random.Random(cfg.seed + 37003*rnd)
+        current = weights(net)
+        payload = ndarrays_to_parameters(current)
         for d in selected:
             entry = info[d.cid]
             n = len(data.clients[d.cid])*entry["epochs"]
             byte_count += size
             # Failure occurs after download and before local training.
-            if outage_draw[d.cid] < min(1, cfg.dropout*(1.4,1,.6)[d.cid//8]):
+            if outage_draw[d.cid] < min(1, cfg.dropout*(1.4,1,.6)[d.cid//(cfg.clients//3)]):
                 entry["status"] = "disconnected"
                 durations.append(d.latency + size*8/(d.mbps*1e6))
                 continue
-            response = clients[d.cid].fit(FitIns(payload, {"epochs":entry["epochs"], "mu":.05 if cfg.method=="fedprox" else 0.}))
-            results.append((None, response))
-            schedule.append((d.cid, entry["epochs"]))
-            byte_count += size
-            durations.append(d.estimate(n,size))
+            fit_cfg = {"epochs":entry["epochs"], "mu":.05 if cfg.method=="fedprox" else 0.}
+            partial = collectors is not None and partial_draw.random() < cfg.partial_dropout
+            if collectors is not None:
+                upload = clients[d.cid].fit_secure(current, fit_cfg, collectors, d.cid, partial)
+            else:
+                response = clients[d.cid].to_client().fit(FitIns(payload, fit_cfg))
+                results.append((None, response))
+                upload = size
+            byte_count += upload
+            durations.append(d.estimate(n,size) + (upload-size)*8/(d.mbps*1e6))
             d.battery -= d.energy(n)
-            d.completed += 1
-            entry["status"] = "completed"
+            if partial:
+                entry["status"] = "partial_upload"
+            else:
+                schedule.append((d.cid, entry["epochs"]))
+                completed.append(d.cid)
+                d.completed += 1
+                entry["status"] = "completed"
             if cfg.dp:
                 eps[d.cid] = accounts[d.cid].get_epsilon(delta=DELTA)
-        applied = len(results)>=cfg.minimum
-        if applied:
+        applied = len(completed)>=cfg.minimum
+        if collectors is not None:
+            averaged = collectors.seal(completed)
+            if averaged is not None:
+                restore(net, averaged)
+        elif applied:
             params, _ = strategy.aggregate_fit(rnd, results, [])
             restore(net, parameters_to_ndarrays(params))
         counts = np.array([d.completed for d in devices])
         fairness = float(counts.sum()**2/(len(counts)*sum(counts**2))) if counts.any() else 0.
-        row = dict(round=rnd, **evaluate(net,val), selected=len(selected), completed=len(results),
+        row = dict(round=rnd, **evaluate(net,val), selected=len(selected), completed=len(completed),
                    aggregated=applied, sim_seconds=max(durations,default=0.), payload_bytes=byte_count,
                    host_wall_seconds=time.perf_counter()-t0, fairness=fairness,
                    max_epsilon=max(eps) if cfg.dp else None)
+        row["alerts"] = []
+        if not applied:
+            row["alerts"].append("quorum_missed")
+        if len(selected) and len(completed) / len(selected) < 0.7:
+            row["alerts"].append("low_completion")
         rows.append(row)
         for d,entry in zip(devices,info):
             entry.update(battery=round(d.battery,2), epsilon=eps[d.cid] if cfg.dp else None)
         details.append(info)
         with (path/"rounds.jsonl").open("a") as f:
             f.write(json.dumps(row)+"\n")
+        state = dict(model=net.state_dict(), rows=rows, details=details, schedule=schedule,
+                     devices=[(d.battery, d.completed, eps[d.cid]) for d in devices],
+                     account_history=[a.history if a is not None else [] for a in accounts],
+                     rng=None if cfg.dp else torch.get_rng_state())
+        tmp = checkpoint.with_suffix(".tmp")
+        torch.save(state, tmp)
+        tmp.replace(checkpoint)
+        if cfg.dp:
+            pending.unlink(missing_ok=True)
         if on_round:
             on_round(row,info)
+        if stop_after == rnd and rnd < cfg.rounds:
+            return path, None
     with torch.random.fork_rng(devices=[]):
         if cfg.dp:
             torch.manual_seed(secrets.randbits(63))
@@ -226,6 +310,10 @@ def simulate(cfg, root=Path("outputs"), on_round=None):
                  first_validation_f1_at_070=next((r["round"] for r in rows if r["macro_f1"]>=.70), None),
                  successful_rounds=sum(r["aggregated"] for r in rows), last=rows[-1])
     torch.save(net.state_dict(), path/"classifier.pt")
+    if final["successful_rounds"]:
+        export_models(net, path / "models")
+        runtime = EdgeRuntime(path / "models")
+        write_json(path / "deployment.json", [runtime.predict(d, "JadeBowl lunch") for d in devices])
     write_json(path/"clients.json",details)
     write_json(path/"summary.json",final)
     return path, final

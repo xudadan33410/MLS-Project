@@ -1,0 +1,1261 @@
+{
+  "cases": {
+    "random-41": {
+      "test": {
+        "accuracy": 0.9935897435897436,
+        "macro_f1": 0.9932789099955516
+      },
+      "unseen": {
+        "accuracy": 0.7653846153846153,
+        "macro_f1": 0.7599789742750996
+      },
+      "config": {
+        "seed": 41,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.39342948717948717,
+        "macro_f1": 0.2941730525946889
+      },
+      "unseen_local": {
+        "accuracy": 0.2588675213675214,
+        "macro_f1": 0.17437133100588773
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 274,
+        "total_local_epochs": 274,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.9935897435897436,
+          "macro_f1": 0.9932789099955516,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006666872650384903
+        },
+        "INT8": {
+          "accuracy": 0.9935897435897436,
+          "macro_f1": 0.9932789099955516,
+          "bytes": 16128,
+          "single_cpu_ms": 0.03579212352633476
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 71624768,
+      "mean_sim_seconds": 6.270253556929338,
+      "p95_sim_seconds": 9.370832641018731,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 0.9978632478632479,
+        "macro_f1": 0.997777503395481,
+        "selected": 10,
+        "completed": 9,
+        "aggregated": true,
+        "sim_seconds": 9.214355660146303,
+        "payload_bytes": 2360128,
+        "host_wall_seconds": 0.018199792131781578,
+        "fairness": 0.8395509035605654,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 274,
+      "selected_fits": 300,
+      "alerts": {}
+    },
+    "adaptive-41": {
+      "test": {
+        "accuracy": 0.9957264957264957,
+        "macro_f1": 0.9955533596837943
+      },
+      "unseen": {
+        "accuracy": 0.8070512820512821,
+        "macro_f1": 0.8081231736160503
+      },
+      "config": {
+        "seed": 41,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "adaptive",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.43865740740740744,
+        "macro_f1": 0.3415888198891263
+      },
+      "unseen_local": {
+        "accuracy": 0.2888888888888889,
+        "macro_f1": 0.20485319497339782
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 273,
+        "total_local_epochs": 380,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.9957264957264957,
+          "macro_f1": 0.9955533596837943,
+          "bytes": 53136,
+          "single_cpu_ms": 0.0064997002482414246
+        },
+        "INT8": {
+          "accuracy": 0.9957264957264957,
+          "macro_f1": 0.9955533596837943,
+          "bytes": 16128,
+          "single_cpu_ms": 0.035291071981191635
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 71419536,
+      "mean_sim_seconds": 6.56643845403544,
+      "p95_sim_seconds": 9.727880815832913,
+      "first_validation_f1_at_070": 5,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "selected": 10,
+        "completed": 9,
+        "aggregated": true,
+        "sim_seconds": 9.214355660146303,
+        "payload_bytes": 2360128,
+        "host_wall_seconds": 0.018981459084898233,
+        "fairness": 0.8735232067510549,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 273,
+      "selected_fits": 300,
+      "alerts": {}
+    },
+    "random-42": {
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "unseen": {
+        "accuracy": 0.7493589743589744,
+        "macro_f1": 0.7433718686692159
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.3818554131054131,
+        "macro_f1": 0.2723620116299319
+      },
+      "unseen_local": {
+        "accuracy": 0.2776175213675214,
+        "macro_f1": 0.1782639366193043
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 265,
+        "total_local_epochs": 265,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "bytes": 53136,
+          "single_cpu_ms": 0.0064587220549583435
+        },
+        "INT8": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "bytes": 16128,
+          "single_cpu_ms": 0.0355839729309082
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 69777680,
+      "mean_sim_seconds": 6.368319161065085,
+      "p95_sim_seconds": 7.686976794606464,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 0.9914529914529915,
+        "macro_f1": 0.9912369175775162,
+        "selected": 10,
+        "completed": 10,
+        "aggregated": true,
+        "sim_seconds": 7.116019601073148,
+        "payload_bytes": 2565360,
+        "host_wall_seconds": 0.018853666726499796,
+        "fairness": 0.8319709032319211,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 265,
+      "selected_fits": 300,
+      "alerts": {
+        "low_completion": 1
+      }
+    },
+    "adaptive-42": {
+      "test": {
+        "accuracy": 0.9978632478632479,
+        "macro_f1": 0.997910999891198
+      },
+      "unseen": {
+        "accuracy": 0.7884615384615384,
+        "macro_f1": 0.7881792929061862
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "adaptive",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.42957621082621084,
+        "macro_f1": 0.32795212746825986
+      },
+      "unseen_local": {
+        "accuracy": 0.3055288461538462,
+        "macro_f1": 0.21418032820693178
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 275,
+        "total_local_epochs": 385,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.9978632478632479,
+          "macro_f1": 0.997910999891198,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006542075425386429
+        },
+        "INT8": {
+          "accuracy": 0.9978632478632479,
+          "macro_f1": 0.997910999891198,
+          "bytes": 16128,
+          "single_cpu_ms": 0.035833101719617844
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 71830000,
+      "mean_sim_seconds": 6.083067480282262,
+      "p95_sim_seconds": 7.807099725354739,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 0.9957264957264957,
+        "macro_f1": 0.9956885032866788,
+        "selected": 10,
+        "completed": 10,
+        "aggregated": true,
+        "sim_seconds": 4.708191592389386,
+        "payload_bytes": 2565360,
+        "host_wall_seconds": 0.02186066610738635,
+        "fairness": 0.8726230037847318,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 275,
+      "selected_fits": 300,
+      "alerts": {
+        "low_completion": 1
+      }
+    },
+    "random-43": {
+      "test": {
+        "accuracy": 0.9893162393162394,
+        "macro_f1": 0.9888544891640867
+      },
+      "unseen": {
+        "accuracy": 0.7948717948717948,
+        "macro_f1": 0.7884559508198365
+      },
+      "config": {
+        "seed": 43,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.4383903133903135,
+        "macro_f1": 0.3341791529469831
+      },
+      "unseen_local": {
+        "accuracy": 0.3062232905982906,
+        "macro_f1": 0.20983978682183171
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 24,
+        "completed_fits": 273,
+        "total_local_epochs": 273,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.9893162393162394,
+          "macro_f1": 0.9888544891640867,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006666872650384903
+        },
+        "INT8": {
+          "accuracy": 0.9914529914529915,
+          "macro_f1": 0.9910935180603662,
+          "bytes": 16128,
+          "single_cpu_ms": 0.035665929317474365
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 71419536,
+      "mean_sim_seconds": 9.38013842835387,
+      "p95_sim_seconds": 10.960613818769872,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 0.9636752136752137,
+        "macro_f1": 0.961727042105105,
+        "selected": 10,
+        "completed": 10,
+        "aggregated": true,
+        "sim_seconds": 10.90917797262469,
+        "payload_bytes": 2565360,
+        "host_wall_seconds": 0.023030791897326708,
+        "fairness": 0.9647017707362535,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 273,
+      "selected_fits": 300,
+      "alerts": {}
+    },
+    "adaptive-43": {
+      "test": {
+        "accuracy": 0.9914529914529915,
+        "macro_f1": 0.9913563993407667
+      },
+      "unseen": {
+        "accuracy": 0.7916666666666666,
+        "macro_f1": 0.7826201276271877
+      },
+      "config": {
+        "seed": 43,
+        "rounds": 30,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "adaptive",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.46981837606837606,
+        "macro_f1": 0.36462304439998583
+      },
+      "unseen_local": {
+        "accuracy": 0.3360309829059829,
+        "macro_f1": 0.23862537019567578
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 24,
+        "completed_fits": 276,
+        "total_local_epochs": 372,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.9914529914529915,
+          "macro_f1": 0.9913563993407667,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006542075425386429
+        },
+        "INT8": {
+          "accuracy": 0.9914529914529915,
+          "macro_f1": 0.9913563993407667,
+          "bytes": 16128,
+          "single_cpu_ms": 0.036125071346759796
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 72035232,
+      "mean_sim_seconds": 9.17968594217607,
+      "p95_sim_seconds": 11.89810110624041,
+      "first_validation_f1_at_070": 6,
+      "successful_rounds": 30,
+      "last": {
+        "round": 30,
+        "accuracy": 0.967948717948718,
+        "macro_f1": 0.9666064608678813,
+        "selected": 10,
+        "completed": 10,
+        "aggregated": true,
+        "sim_seconds": 10.90917797262469,
+        "payload_bytes": 2565360,
+        "host_wall_seconds": 0.023514708038419485,
+        "fairness": 0.996859296482412,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 276,
+      "selected_fits": 300,
+      "alerts": {
+        "low_completion": 1
+      }
+    },
+    "privacy-off": {
+      "test": {
+        "accuracy": 0.7564102564102564,
+        "macro_f1": 0.7162135306568003
+      },
+      "unseen": {
+        "accuracy": 0.5089743589743589,
+        "macro_f1": 0.4332133172777743
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.19435541310541313,
+        "macro_f1": 0.10399923372640374
+      },
+      "unseen_local": {
+        "accuracy": 0.15045405982905982,
+        "macro_f1": 0.05984490258999362
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 69,
+        "total_local_epochs": 69,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.7564102564102564,
+          "macro_f1": 0.7162135306568003,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006416346877813339
+        },
+        "INT8": {
+          "accuracy": 0.7542735042735043,
+          "macro_f1": 0.7113290051650469,
+          "bytes": 16128,
+          "single_cpu_ms": 0.035833101719617844
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 18265328,
+      "mean_sim_seconds": 6.129536555932358,
+      "p95_sim_seconds": 7.405182723126441,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.7991452991452992,
+        "macro_f1": 0.7571246316860307,
+        "selected": 10,
+        "completed": 8,
+        "aggregated": true,
+        "sim_seconds": 5.179791717958635,
+        "payload_bytes": 2154896,
+        "host_wall_seconds": 0.01600308297201991,
+        "fairness": 0.7429775280898876,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 69,
+      "selected_fits": 80,
+      "alerts": {}
+    },
+    "privacy-on": {
+      "test": {
+        "accuracy": 0.42948717948717946,
+        "macro_f1": 0.35673361909446605
+      },
+      "unseen": {
+        "accuracy": 0.1064102564102564,
+        "macro_f1": 0.07824996258824793
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": true,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.15527065527065528,
+        "macro_f1": 0.07553773139591333
+      },
+      "unseen_local": {
+        "accuracy": 0.11065705128205128,
+        "macro_f1": 0.039708460627080916
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 69,
+        "total_local_epochs": 69,
+        "dp": true,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.42948717948717946,
+          "macro_f1": 0.35673361909446605,
+          "bytes": 53136,
+          "single_cpu_ms": 0.00658305361866951
+        },
+        "INT8": {
+          "accuracy": 0.43162393162393164,
+          "macro_f1": 0.3590399932363708,
+          "bytes": 16128,
+          "single_cpu_ms": 0.03645801916718483
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": 1e-05,
+      "total_payload_bytes": 18265328,
+      "mean_sim_seconds": 6.129536555932358,
+      "p95_sim_seconds": 7.405182723126441,
+      "first_validation_f1_at_070": null,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.45726495726495725,
+        "macro_f1": 0.4076909010084243,
+        "selected": 10,
+        "completed": 8,
+        "aggregated": true,
+        "sim_seconds": 5.179791717958635,
+        "payload_bytes": 2154896,
+        "host_wall_seconds": 0.37479537492617965,
+        "fairness": 0.7429775280898876,
+        "max_epsilon": 6.036886914076237,
+        "alerts": []
+      },
+      "completed_fits": 69,
+      "selected_fits": 80,
+      "alerts": {}
+    },
+    "privacy-plain": {
+      "test": {
+        "accuracy": 0.7564102564102564,
+        "macro_f1": 0.7162135306568003
+      },
+      "unseen": {
+        "accuracy": 0.5089743589743589,
+        "macro_f1": 0.4332133172777743
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": false,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.19435541310541313,
+        "macro_f1": 0.10399923372640374
+      },
+      "unseen_local": {
+        "accuracy": 0.15045405982905982,
+        "macro_f1": 0.05984490258999362
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 69,
+        "total_local_epochs": 69,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.7564102564102564,
+          "macro_f1": 0.7162135306568003,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006458256393671036
+        },
+        "INT8": {
+          "accuracy": 0.7542735042735043,
+          "macro_f1": 0.7113290051650469,
+          "bytes": 16128,
+          "single_cpu_ms": 0.036084093153476715
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 7644296,
+      "mean_sim_seconds": 5.77853755724182,
+      "p95_sim_seconds": 6.80721211971131,
+      "first_validation_f1_at_070": 7,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.7991452991452992,
+        "macro_f1": 0.7571246316860307,
+        "selected": 10,
+        "completed": 8,
+        "aggregated": true,
+        "sim_seconds": 5.009634560766817,
+        "payload_bytes": 923472,
+        "host_wall_seconds": 0.013295833021402359,
+        "fairness": 0.7429775280898876,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 69,
+      "selected_fits": 80,
+      "alerts": {}
+    },
+    "fedprox": {
+      "test": {
+        "accuracy": 0.7393162393162394,
+        "macro_f1": 0.6948309540568721
+      },
+      "unseen": {
+        "accuracy": 0.49615384615384617,
+        "macro_f1": 0.4167337050883961
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 10,
+        "method": "fedprox",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.19435541310541313,
+        "macro_f1": 0.10399923372640374
+      },
+      "unseen_local": {
+        "accuracy": 0.15045405982905982,
+        "macro_f1": 0.05984490258999362
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 21,
+        "completed_fits": 69,
+        "total_local_epochs": 69,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.7393162393162394,
+          "macro_f1": 0.6948309540568721,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006500165909528732
+        },
+        "INT8": {
+          "accuracy": 0.7393162393162394,
+          "macro_f1": 0.6948674633389313,
+          "bytes": 16128,
+          "single_cpu_ms": 0.035375356674194336
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 18265328,
+      "mean_sim_seconds": 6.129536555932358,
+      "p95_sim_seconds": 7.405182723126441,
+      "first_validation_f1_at_070": 8,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.7970085470085471,
+        "macro_f1": 0.7560940831520766,
+        "selected": 10,
+        "completed": 8,
+        "aggregated": true,
+        "sim_seconds": 5.179791717958635,
+        "payload_bytes": 2154896,
+        "host_wall_seconds": 0.01709566731005907,
+        "fairness": 0.7429775280898876,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 69,
+      "selected_fits": 80,
+      "alerts": {}
+    },
+    "fleet-12": {
+      "test": {
+        "accuracy": 0.7756410256410257,
+        "macro_f1": 0.7668168088977867
+      },
+      "unseen": {
+        "accuracy": 0.3384615384615385,
+        "macro_f1": 0.28087086527064314
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 5,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 12,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.29291310541310545,
+        "macro_f1": 0.17839404451098909
+      },
+      "unseen_local": {
+        "accuracy": 0.2319444444444444,
+        "macro_f1": 0.1326928818864033
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 12,
+        "trained_clients": 8,
+        "completed_fits": 36,
+        "total_local_epochs": 36,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.7756410256410257,
+          "macro_f1": 0.7668168088977867,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006541609764099121
+        },
+        "INT8": {
+          "accuracy": 0.7756410256410257,
+          "macro_f1": 0.7654522095927437,
+          "bytes": 16128,
+          "single_cpu_ms": 0.03541726619005203
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 9440512,
+      "mean_sim_seconds": 8.90918417380972,
+      "p95_sim_seconds": 14.370595595161397,
+      "first_validation_f1_at_070": 6,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.7841880341880342,
+        "macro_f1": 0.7762227537785289,
+        "selected": 5,
+        "completed": 4,
+        "aggregated": true,
+        "sim_seconds": 2.1378699599293824,
+        "payload_bytes": 1077448,
+        "host_wall_seconds": 0.011599874589592218,
+        "fairness": 0.627906976744186,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 36,
+      "selected_fits": 40,
+      "alerts": {
+        "low_completion": 1
+      }
+    },
+    "fleet-48": {
+      "test": {
+        "accuracy": 0.3418803418803419,
+        "macro_f1": 0.30326998717946685
+      },
+      "unseen": {
+        "accuracy": 0.19807692307692307,
+        "macro_f1": 0.13295368670502664
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 20,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.1,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 2,
+        "clients": 48,
+        "secure": true,
+        "partial_dropout": 0.0
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.13092058404558407,
+        "macro_f1": 0.04958719601160314
+      },
+      "unseen_local": {
+        "accuracy": 0.11029647435897437,
+        "macro_f1": 0.03035751573357277
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 48,
+        "trained_clients": 43,
+        "completed_fits": 146,
+        "total_local_epochs": 146,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.3418803418803419,
+          "macro_f1": 0.30326998717946685,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006541144102811813
+        },
+        "INT8": {
+          "accuracy": 0.34615384615384615,
+          "macro_f1": 0.30659870953419344,
+          "bytes": 16128,
+          "single_cpu_ms": 0.03554113209247589
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 38172512,
+      "mean_sim_seconds": 5.049563049251606,
+      "p95_sim_seconds": 7.519456210933536,
+      "first_validation_f1_at_070": null,
+      "successful_rounds": 8,
+      "last": {
+        "round": 8,
+        "accuracy": 0.38247863247863245,
+        "macro_f1": 0.3324706517806472,
+        "selected": 20,
+        "completed": 19,
+        "aggregated": true,
+        "sim_seconds": 6.549303751620424,
+        "payload_bytes": 4925488,
+        "host_wall_seconds": 0.024359708186239004,
+        "fairness": 0.7304002192982456,
+        "max_epsilon": null,
+        "alerts": []
+      },
+      "completed_fits": 146,
+      "selected_fits": 160,
+      "alerts": {}
+    },
+    "dropout": {
+      "test": {
+        "accuracy": 0.09615384615384616,
+        "macro_f1": 0.017543859649122806
+      },
+      "unseen": {
+        "accuracy": 0.09615384615384616,
+        "macro_f1": 0.017543859649122806
+      },
+      "config": {
+        "seed": 42,
+        "rounds": 8,
+        "per_round": 10,
+        "method": "fedavg",
+        "scheduler": "random",
+        "iid": false,
+        "dropout": 0.4,
+        "dp": false,
+        "epsilon_limit": 18,
+        "minimum": 6,
+        "clients": 24,
+        "secure": true,
+        "partial_dropout": 0.4
+      },
+      "feature_version": 2,
+      "local_only": {
+        "accuracy": 0.11956908831908834,
+        "macro_f1": 0.03815647463494503
+      },
+      "unseen_local": {
+        "accuracy": 0.10745192307692308,
+        "macro_f1": 0.027696940394176656
+      },
+      "local_only_protocol": {
+        "averaging": "unweighted_device_mean",
+        "evaluated_clients": 24,
+        "trained_clients": 15,
+        "completed_fits": 27,
+        "total_local_epochs": 27,
+        "dp": false,
+        "workload": "same_completed_client_fits",
+        "splits": "same_global_holdouts"
+      },
+      "quantization": {
+        "FP32": {
+          "accuracy": 0.09615384615384616,
+          "macro_f1": 0.017543859649122806,
+          "bytes": 53136,
+          "single_cpu_ms": 0.006500165909528732
+        },
+        "INT8": {
+          "accuracy": 0.09615384615384616,
+          "macro_f1": 0.017543859649122806,
+          "bytes": 16128,
+          "single_cpu_ms": 0.03616558387875557
+        }
+      },
+      "rule": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "privacy_delta": null,
+      "total_payload_bytes": 11800520,
+      "mean_sim_seconds": 4.920445092010248,
+      "p95_sim_seconds": 7.008097318621648,
+      "first_validation_f1_at_070": null,
+      "successful_rounds": 0,
+      "last": {
+        "round": 8,
+        "accuracy": 0.09615384615384616,
+        "macro_f1": 0.017543859649122806,
+        "selected": 10,
+        "completed": 3,
+        "aggregated": false,
+        "sim_seconds": 5.066356560986573,
+        "payload_bytes": 1436584,
+        "host_wall_seconds": 0.012679917272180319,
+        "fairness": 0.48214285714285715,
+        "max_epsilon": null,
+        "alerts": [
+          "quorum_missed",
+          "low_completion"
+        ]
+      },
+      "completed_fits": 27,
+      "selected_fits": 80,
+      "alerts": {
+        "quorum_missed": 8,
+        "low_completion": 8
+      }
+    }
+  },
+  "anomaly_trace": [
+    {
+      "round": 1,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 4,
+      "aggregated": false,
+      "sim_seconds": 7.042697314263202,
+      "payload_bytes": 1436584,
+      "host_wall_seconds": 0.1398920831270516,
+      "fairness": 0.16666666666666666,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 2,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 2,
+      "aggregated": false,
+      "sim_seconds": 2.893645790554897,
+      "payload_bytes": 1539200,
+      "host_wall_seconds": 0.032656666822731495,
+      "fairness": 0.15,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 3,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 4,
+      "aggregated": false,
+      "sim_seconds": 2.7779795034583743,
+      "payload_bytes": 1436584,
+      "host_wall_seconds": 0.0704915001988411,
+      "fairness": 0.23148148148148148,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 4,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 4,
+      "aggregated": false,
+      "sim_seconds": 5.102597736850309,
+      "payload_bytes": 1641816,
+      "host_wall_seconds": 0.020023541059345007,
+      "fairness": 0.3712121212121212,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 5,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 4,
+      "aggregated": false,
+      "sim_seconds": 6.943840183858764,
+      "payload_bytes": 1744432,
+      "host_wall_seconds": 0.03131879214197397,
+      "fairness": 0.39705882352941174,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 6,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 3,
+      "aggregated": false,
+      "sim_seconds": 2.689717617132151,
+      "payload_bytes": 1231352,
+      "host_wall_seconds": 0.01648229220882058,
+      "fairness": 0.47115384615384615,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 7,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 3,
+      "aggregated": false,
+      "sim_seconds": 6.846726028977718,
+      "payload_bytes": 1333968,
+      "host_wall_seconds": 0.009384166914969683,
+      "fairness": 0.48,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    },
+    {
+      "round": 8,
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "selected": 10,
+      "completed": 3,
+      "aggregated": false,
+      "sim_seconds": 5.066356560986573,
+      "payload_bytes": 1436584,
+      "host_wall_seconds": 0.012679917272180319,
+      "fairness": 0.48214285714285715,
+      "max_epsilon": null,
+      "alerts": [
+        "quorum_missed",
+        "low_completion"
+      ]
+    }
+  ]
+}

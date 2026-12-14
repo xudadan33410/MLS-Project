@@ -1,0 +1,25 @@
+{
+  "protocol": {
+    "plain": [
+      -0.20799998939037323,
+      0.15003325045108795,
+      0.07999999821186066
+    ],
+    "decoded": [
+      -0.20799998939037323,
+      0.15003328025341034,
+      0.07999992370605469
+    ],
+    "max_abs_error": 7.450580596923828e-08,
+    "partial_upload_excluded": true,
+    "one_of_two_aborted": true,
+    "identical_retry_counted_once": true,
+    "stale_upload_rejected": "STALE"
+  },
+  "resumed_model_max_abs_error": 0.0,
+  "resumed_dp_epsilon": [
+    2.270405410533776,
+    3.295693863488077
+  ],
+  "resumed_private_rounds": 2
+}

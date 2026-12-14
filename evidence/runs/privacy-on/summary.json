@@ -1,0 +1,82 @@
+{
+  "test": {
+    "accuracy": 0.42948717948717946,
+    "macro_f1": 0.35673361909446605
+  },
+  "unseen": {
+    "accuracy": 0.1064102564102564,
+    "macro_f1": 0.07824996258824793
+  },
+  "config": {
+    "seed": 42,
+    "rounds": 8,
+    "per_round": 10,
+    "method": "fedavg",
+    "scheduler": "random",
+    "iid": false,
+    "dropout": 0.1,
+    "dp": true,
+    "epsilon_limit": 18,
+    "minimum": 2,
+    "clients": 24,
+    "secure": true,
+    "partial_dropout": 0.0
+  },
+  "feature_version": 2,
+  "local_only": {
+    "accuracy": 0.15527065527065528,
+    "macro_f1": 0.07553773139591333
+  },
+  "unseen_local": {
+    "accuracy": 0.11065705128205128,
+    "macro_f1": 0.039708460627080916
+  },
+  "local_only_protocol": {
+    "averaging": "unweighted_device_mean",
+    "evaluated_clients": 24,
+    "trained_clients": 21,
+    "completed_fits": 69,
+    "total_local_epochs": 69,
+    "dp": true,
+    "workload": "same_completed_client_fits",
+    "splits": "same_global_holdouts"
+  },
+  "quantization": {
+    "FP32": {
+      "accuracy": 0.42948717948717946,
+      "macro_f1": 0.35673361909446605,
+      "bytes": 53136,
+      "single_cpu_ms": 0.00658305361866951
+    },
+    "INT8": {
+      "accuracy": 0.43162393162393164,
+      "macro_f1": 0.3590399932363708,
+      "bytes": 16128,
+      "single_cpu_ms": 0.03645801916718483
+    }
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "privacy_delta": 1e-05,
+  "total_payload_bytes": 18265328,
+  "mean_sim_seconds": 6.129536555932358,
+  "p95_sim_seconds": 7.405182723126441,
+  "first_validation_f1_at_070": null,
+  "successful_rounds": 8,
+  "last": {
+    "round": 8,
+    "accuracy": 0.45726495726495725,
+    "macro_f1": 0.4076909010084243,
+    "selected": 10,
+    "completed": 8,
+    "aggregated": true,
+    "sim_seconds": 5.179791717958635,
+    "payload_bytes": 2154896,
+    "host_wall_seconds": 0.37479537492617965,
+    "fairness": 0.7429775280898876,
+    "max_epsilon": 6.036886914076237,
+    "alerts": []
+  }
+}

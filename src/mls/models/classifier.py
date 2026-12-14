@@ -70,12 +70,16 @@ def rule(text):
     return int(np.argmax(hits)) if max(hits) else -1
 
 
-def quantize(net):
+def configure_quantized_cpu():
     if torch.backends.quantized.engine == "none":
         torch.backends.quantized.engine = next(
             engine for engine in ("qnnpack", "x86", "fbgemm")
             if engine in torch.backends.quantized.supported_engines
         )
+
+
+def quantize(net):
+    configure_quantized_cpu()
     return torch.ao.quantization.quantize_dynamic(net.eval(), {nn.Linear}, dtype=torch.qint8)
 
 

@@ -15,9 +15,11 @@ from app import design
 from mls import spending as store
 from mls.data.transactions import LABELS
 from mls.federated.simulation import Config, simulate
-from mls.models.classifier import FEATURE_VERSION, features, model, quantize
+from mls.models.classifier import configure_quantized_cpu, FEATURE_VERSION, features, model, quantize
 
 
+BUNDLED_EVIDENCE = Path(__file__).resolve().parents[1] / "evidence"
+FEATURED_RUN = BUNDLED_EVIDENCE / "runs/random-42/summary.json"
 DEPLOYMENT_KEY = "expense-model-run"
 CJK = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
 ENGLISH = re.compile(r"[a-zA-Z]{2,}")
@@ -29,7 +31,10 @@ def output_directory():
 
 def _archives():
     archives = []
-    for path in output_directory().glob("*/summary.json"):
+    candidates = list(output_directory().glob("*/summary.json"))
+    if "MLS_OUTPUT_DIR" not in os.environ and FEATURED_RUN.is_file():
+        candidates.append(FEATURED_RUN)
+    for path in candidates:
         try:
             summary = json.loads(path.read_text(encoding="utf-8"))
             if (isinstance(summary.get("feature_version", 1), int)
@@ -45,6 +50,10 @@ def _archives():
 def load_classifier(path, precision, checkpoint_stamp):
     # The modification timestamp is part of the cache key for repaired archives.
     torch.set_num_threads(1)
+    if Path(path).name in {"INT8.pt", "FP32.pt"}:
+        if precision == "INT8":
+            configure_quantized_cpu()
+        return torch.jit.load(path, map_location="cpu").eval()
     net = model()
     net.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
     return quantize(net) if precision == "INT8" else net.eval()
@@ -53,7 +62,10 @@ def load_classifier(path, precision, checkpoint_stamp):
 def _checkpoint(path, summary, precision):
     if summary.get("feature_version", 1) not in (1, FEATURE_VERSION) or summary.get("successful_rounds", 1) < 1:
         return None
-    weights = path.parent / "classifier.pt"
+    folder = BUNDLED_EVIDENCE if path == FEATURED_RUN else path.parent
+    weights = folder / "models" / f"{precision}.pt"
+    if not weights.is_file():
+        weights = path.parent / "classifier.pt"
     try:
         return load_classifier(str(weights), precision, weights.stat().st_mtime_ns)
     except (OSError, RuntimeError, ValueError, EOFError, pickle.UnpicklingError, KeyError, IndexError, StopIteration):
@@ -186,6 +198,9 @@ def render(db=None):
             prob = a.selectbox("基准掉线概率", [0, .1, .3], index=1, format_func=lambda n: f"{n:.0%}")
             partition = b.selectbox("数据划分", ["Non-IID", "IID"])
             dp = c.checkbox("开启差分隐私", help="开启本地 DP-SGD 后会记录每台设备的隐私预算，也会延长训练时间。")
+            secure = st.checkbox("安全聚合（双收集器）", value=True)
+            minimum = st.number_input("聚合最少参与设备", min_value=2, max_value=10, value=2)
+            partial = st.selectbox("安全聚合中途上传失败率", [0, .1, .4], format_func=lambda n: f"{n:.0%}")
             launch = st.form_submit_button("确认并开始训练", type="primary", icon=":material/pets:")
         if launch:
             progress = st.progress(0, text="正在准备合成数据…")
@@ -193,10 +208,14 @@ def render(db=None):
 
             def update(row, _detail):
                 progress.progress(row["round"] / rounds_count, text=f'第 {row["round"]} / {rounds_count} 轮')
+                if row["alerts"]:
+                    live.warning(f'第 {row["round"]} 轮告警 · {", ".join(row["alerts"])} · {row["completed"]}/{row["selected"]} 台完成')
+                    return
                 live.caption(f'验证集 Macro-F1 {row["macro_f1"]:.3f} · {row["completed"]}/{row["selected"]} 台选中设备完成训练')
 
             path, _ = simulate(Config(method=method.lower(), scheduler="adaptive" if policy == "自适应调度" else "random",
-                                      rounds=rounds_count, dropout=prob, iid=partition == "IID", dp=dp),
+                                      rounds=rounds_count, dropout=prob, iid=partition == "IID", dp=dp, secure=secure, minimum=int(minimum),
+                                      partial_dropout=partial if secure else 0.),
                                output_directory(), update)
             st.session_state["lab-history"] = path / "summary.json"
             st.success("本轮实验已归档。下方可以查看对照结果，并选择用于记账的模型。", icon=":material/pets:")

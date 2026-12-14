@@ -1,0 +1,82 @@
+{
+  "test": {
+    "accuracy": 0.9893162393162394,
+    "macro_f1": 0.9888544891640867
+  },
+  "unseen": {
+    "accuracy": 0.7948717948717948,
+    "macro_f1": 0.7884559508198365
+  },
+  "config": {
+    "seed": 43,
+    "rounds": 30,
+    "per_round": 10,
+    "method": "fedavg",
+    "scheduler": "random",
+    "iid": false,
+    "dropout": 0.1,
+    "dp": false,
+    "epsilon_limit": 18,
+    "minimum": 2,
+    "clients": 24,
+    "secure": true,
+    "partial_dropout": 0.0
+  },
+  "feature_version": 2,
+  "local_only": {
+    "accuracy": 0.4383903133903135,
+    "macro_f1": 0.3341791529469831
+  },
+  "unseen_local": {
+    "accuracy": 0.3062232905982906,
+    "macro_f1": 0.20983978682183171
+  },
+  "local_only_protocol": {
+    "averaging": "unweighted_device_mean",
+    "evaluated_clients": 24,
+    "trained_clients": 24,
+    "completed_fits": 273,
+    "total_local_epochs": 273,
+    "dp": false,
+    "workload": "same_completed_client_fits",
+    "splits": "same_global_holdouts"
+  },
+  "quantization": {
+    "FP32": {
+      "accuracy": 0.9893162393162394,
+      "macro_f1": 0.9888544891640867,
+      "bytes": 53136,
+      "single_cpu_ms": 0.006666872650384903
+    },
+    "INT8": {
+      "accuracy": 0.9914529914529915,
+      "macro_f1": 0.9910935180603662,
+      "bytes": 16128,
+      "single_cpu_ms": 0.035665929317474365
+    }
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "privacy_delta": null,
+  "total_payload_bytes": 71419536,
+  "mean_sim_seconds": 9.38013842835387,
+  "p95_sim_seconds": 10.960613818769872,
+  "first_validation_f1_at_070": 7,
+  "successful_rounds": 30,
+  "last": {
+    "round": 30,
+    "accuracy": 0.9636752136752137,
+    "macro_f1": 0.961727042105105,
+    "selected": 10,
+    "completed": 10,
+    "aggregated": true,
+    "sim_seconds": 10.90917797262469,
+    "payload_bytes": 2565360,
+    "host_wall_seconds": 0.023030791897326708,
+    "fairness": 0.9647017707362535,
+    "max_epsilon": null,
+    "alerts": []
+  }
+}

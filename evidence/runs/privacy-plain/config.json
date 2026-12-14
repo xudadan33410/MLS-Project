@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "rounds": 8,
+  "per_round": 10,
+  "method": "fedavg",
+  "scheduler": "random",
+  "iid": false,
+  "dropout": 0.1,
+  "dp": false,
+  "epsilon_limit": 18,
+  "minimum": 2,
+  "clients": 24,
+  "secure": false,
+  "partial_dropout": 0.0
+}

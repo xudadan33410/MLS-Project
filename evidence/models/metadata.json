@@ -1,0 +1,18 @@
+{
+  "feature_version": 2,
+  "labels": [
+    "餐饮",
+    "交通",
+    "购物",
+    "食品杂货",
+    "娱乐",
+    "住房",
+    "水电",
+    "健康",
+    "教育",
+    "旅行"
+  ],
+  "input": "float32[N,256]",
+  "format": "TorchScript CPU",
+  "quantization": "dynamic qint8 linear weights"
+}

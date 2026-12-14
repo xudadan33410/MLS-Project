@@ -1,0 +1,85 @@
+{
+  "test": {
+    "accuracy": 0.09615384615384616,
+    "macro_f1": 0.017543859649122806
+  },
+  "unseen": {
+    "accuracy": 0.09615384615384616,
+    "macro_f1": 0.017543859649122806
+  },
+  "config": {
+    "seed": 42,
+    "rounds": 8,
+    "per_round": 10,
+    "method": "fedavg",
+    "scheduler": "random",
+    "iid": false,
+    "dropout": 0.4,
+    "dp": false,
+    "epsilon_limit": 18,
+    "minimum": 6,
+    "clients": 24,
+    "secure": true,
+    "partial_dropout": 0.4
+  },
+  "feature_version": 2,
+  "local_only": {
+    "accuracy": 0.11956908831908834,
+    "macro_f1": 0.03815647463494503
+  },
+  "unseen_local": {
+    "accuracy": 0.10745192307692308,
+    "macro_f1": 0.027696940394176656
+  },
+  "local_only_protocol": {
+    "averaging": "unweighted_device_mean",
+    "evaluated_clients": 24,
+    "trained_clients": 15,
+    "completed_fits": 27,
+    "total_local_epochs": 27,
+    "dp": false,
+    "workload": "same_completed_client_fits",
+    "splits": "same_global_holdouts"
+  },
+  "quantization": {
+    "FP32": {
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "bytes": 53136,
+      "single_cpu_ms": 0.006500165909528732
+    },
+    "INT8": {
+      "accuracy": 0.09615384615384616,
+      "macro_f1": 0.017543859649122806,
+      "bytes": 16128,
+      "single_cpu_ms": 0.03616558387875557
+    }
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "privacy_delta": null,
+  "total_payload_bytes": 11800520,
+  "mean_sim_seconds": 4.920445092010248,
+  "p95_sim_seconds": 7.008097318621648,
+  "first_validation_f1_at_070": null,
+  "successful_rounds": 0,
+  "last": {
+    "round": 8,
+    "accuracy": 0.09615384615384616,
+    "macro_f1": 0.017543859649122806,
+    "selected": 10,
+    "completed": 3,
+    "aggregated": false,
+    "sim_seconds": 5.066356560986573,
+    "payload_bytes": 1436584,
+    "host_wall_seconds": 0.012679917272180319,
+    "fairness": 0.48214285714285715,
+    "max_epsilon": null,
+    "alerts": [
+      "quorum_missed",
+      "low_completion"
+    ]
+  }
+}

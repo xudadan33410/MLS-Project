@@ -1,0 +1,122 @@
+[
+  {
+    "cid": 0,
+    "device": "手机",
+    "memory_mib": 24,
+    "battery": 22.76556912584396,
+    "precision": "INT8",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.005166046321392059
+  },
+  {
+    "cid": 1,
+    "device": "手机",
+    "memory_mib": 41,
+    "battery": 16.41570258535718,
+    "precision": "INT8",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.005166977643966675
+  },
+  {
+    "cid": 2,
+    "device": "手机",
+    "memory_mib": 24,
+    "battery": 27.209345787627957,
+    "precision": "INT8",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.005125068128108978
+  },
+  {
+    "cid": 3,
+    "device": "手机",
+    "memory_mib": 28,
+    "battery": 27.832828319500667,
+    "precision": "INT8",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0050836242735385895
+  },
+  {
+    "cid": 4,
+    "device": "平板",
+    "memory_mib": 87,
+    "battery": 31.745151772028272,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037918798625469208
+  },
+  {
+    "cid": 5,
+    "device": "平板",
+    "memory_mib": 93,
+    "battery": 37.1979464949181,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.003750436007976532
+  },
+  {
+    "cid": 6,
+    "device": "平板",
+    "memory_mib": 72,
+    "battery": 34.25533319372781,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037918798625469208
+  },
+  {
+    "cid": 7,
+    "device": "平板",
+    "memory_mib": 88,
+    "battery": 51.91235470600795,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037499703466892242
+  },
+  {
+    "cid": 8,
+    "device": "PC",
+    "memory_mib": 275,
+    "battery": 79.84182840729521,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037909485399723053
+  },
+  {
+    "cid": 9,
+    "device": "PC",
+    "memory_mib": 222,
+    "battery": 80.9808465365543,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037080608308315277
+  },
+  {
+    "cid": 10,
+    "device": "PC",
+    "memory_mib": 136,
+    "battery": 68.02245836209482,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0037080608308315277
+  },
+  {
+    "cid": 11,
+    "device": "PC",
+    "memory_mib": 164,
+    "battery": 67.50881213995414,
+    "precision": "FP32",
+    "text": "JadeBowl lunch",
+    "label": "餐饮",
+    "cpu_ms": 0.0036670826375484467
+  }
+]

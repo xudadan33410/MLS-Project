@@ -32,7 +32,24 @@ SQLite ledgers live in `data/local/` and stay on the device. Training reads only
 .venv/bin/python experiments/run.py --method fedprox --scheduler adaptive --dp --rounds 2
 ```
 
-Demo training runs PyTorch client optimization and Flower aggregation inside one process. Device speed, memory, battery, dropouts, and transfer times are simulated. The dashboard labels payload byte counts separately from host wall time. Privacy mode uses Opacus example-level DP-SGD with per-client RDP accounting at delta 1e-5. The in-process coordinator can inspect individual updates. Secure aggregation is a future extension. The synthetic corpus includes Chinese and English merchant aliases and purchase descriptions. The lab reports held-out synthetic scores and local user review counts separately. The keyword baseline knows the generator vocabulary.
+The simulation profiles three equal groups of phones, tablets and PCs. PyTorch trains real client models on synthetic records; online status, bandwidth, latency, energy and elapsed device time are simulated. Secure mode splits weighted updates between two non-colluding collector subprocesses. DP mode uses Opacus clipping, Gaussian noise and per-client RDP accounting at delta 1e-5. See [architecture and threat model](docs/README.md) for assumptions.
+
+## Final project verification
+
+Supported development host: Python 3.11 on macOS or Linux (POSIX file locking), CPU PyTorch with QNNPACK or an x86 quantization backend. Create an environment with the pinned requirements above. On Windows use a Linux environment. No GPU, dataset download or API keys are needed after package installation. Compare floating-point metrics and counts; DP noise and wall-clock latency vary. Only load trusted model/checkpoint files.
+
+From the source root with the environment active:
+
+```sh
+python -m unittest discover -s tests -v
+python experiments/run.py --rounds 3 --secure --dp
+python experiments/run.py --rounds 3 --secure --stop-after 1
+# Substitute the directory printed by the preceding command:
+python experiments/run.py --resume outputs/YOUR_RUN
+python experiments/evaluate.py /tmp/pocket-journal-new-results
+```
+
+The last command requires a new destination. It builds 13 comparisons, traces, two inference graphs, monitoring and recovery proof. Inspect the completed demonstration in the repository under `evidence/`; the submission ZIP provides `results/` and `models/` at its root. Within the repository run `python experiments/infer.py evidence/models "JadeBowl lunch" --memory 48` from the source root. The ZIP has its own quick start. INT8 initialization picks an available CPU backend; a CPU lacking quantized kernels can use FP32 with a 200 MiB profile and battery above 20%. The fallback demonstrates FP32 only.
 
 ## Repository layout
 
@@ -47,3 +64,5 @@ Demo training runs PyTorch client optimization and Flower aggregation inside one
 | `experiments/` | Reproducible experiments and baseline comparisons |
 | `tests/` | Automated checks |
 | `docs/` | Architecture, evaluation, and setup notes |
+
+The final report and audience slides are at the root of this branch. Generate a fresh review archive with `python experiments/package.py dist/PocketJournal_LocalReview.zip`. See [the archive quick start](docs/Archive_README.md). For the academic references, methods and limitations, see [the report](FinalReport.pdf). The project uses the individual submission track.
